@@ -1,0 +1,19 @@
+                              Entry quarter All parties        Established parties       
+side                                             Before  After              Before  After
+Saxony                               2014Q3       1,546  1,326               1,546  1,104
+Brandenburg                          2014Q4         956  1,234                 956  1,016
+Thuringia                            2014Q4       1,552  1,535               1,552  1,219
+Hamburg                              2015Q1       1,456  1,369               1,456  1,177
+Bremen                               2015Q3         832  1,089                 832  1,077
+Saxony-Anhalt                        2016Q2       1,015  1,721               1,015  1,225
+Baden-Württemberg                    2016Q2       1,028  1,038               1,028    857
+Rhineland-Palatinate                 2016Q2         877  1,253                 877    976
+Mecklenburg-Western Pomerania        2016Q4       1,100  1,178               1,100    834
+Berlin                               2016Q4         838  1,443                 838  1,202
+Saarland                             2017Q2         389    416                 389    314
+North Rhine-Westphalia               2017Q2       1,897  1,804               1,897  1,461
+Schleswig-Holstein                   2017Q2       1,449  1,479               1,449  1,240
+Lower Saxony                         2017Q4       1,487  1,826               1,487  1,511
+Bavaria                              2018Q4       1,245  1,911               1,245  1,600
+Hesse                                2019Q1       1,137  1,439               1,137  1,184
+Total                                            18,804 22,061              18,804 17,997

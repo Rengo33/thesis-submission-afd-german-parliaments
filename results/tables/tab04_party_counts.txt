@@ -1,0 +1,10 @@
+period       Before the AfD AfD entering After the last entry    Total
+CDU/CSU              25,265       19,728               33,063   78,056
+SPD                  24,508       17,715               31,237   73,460
+Greens               22,335       16,475               27,944   66,754
+Die Linke            18,549       10,869               17,135   46,553
+FDP                  17,503        9,279               19,488   46,270
+AfD                      --        9,719               33,282   43,001
+Freie Wähler          1,293        1,508                4,563    7,364
+BSW                      --           --                1,260    1,260
+Total               109,453       85,293              167,972  362,718

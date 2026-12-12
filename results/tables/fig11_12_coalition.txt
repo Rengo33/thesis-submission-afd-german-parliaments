@@ -1,0 +1,30 @@
+Pairs of parties: share of i's speeches naming j that criticise j, year after minus year before (percentage points)
+   AfD entry, all pairs              -7.00 [-10.59, -3.40] p 0.001 falls 14/16
+   AfD entry, same roles             -5.54 [-9.81, -1.28] p 0.015 falls 10/12
+   Ordinary elections, all pairs     -1.88 [-4.52, +0.77] p 0.151 falls 10/16
+   Ordinary elections, same roles    -0.17 [-4.72, +4.38] p 0.934 falls 5/10
+   Opposition about government       -5.25 [-9.66, -0.83] p 0.024 falls 9/12
+   Government about opposition       -2.86 [-9.66, +3.95] p 0.376 falls 6/12
+   Opposition about opposition       -9.25 [-15.78, -2.72] p 0.015 falls 6/6
+   Coalition partners                -6.68 [-15.25, +1.90] p 0.105 falls 6/7
+   AfD entry, changed roles          -9.69 [-15.92, -3.46] p 0.007 falls 9/10
+   same roles, entry minus ordinary  -5.37 [-11.20, +0.46] p 0.069
+
+Change of government at entry (criticise | name, year after minus year before)
+   Baden-Württemberg       GRUENE+SPD             -> CDU+GRUENE             -10.3
+   Bayern                  CDU                    -> CDU+FW                  -8.5
+   Berlin                  CDU+SPD                -> GRUENE+LINKE+SPD        -0.7
+   Brandenburg             LINKE+SPD              -> LINKE+SPD               -6.9
+   Bremen                  GRUENE+SPD             -> GRUENE+SPD              -4.4
+   Hamburg                 SPD                    -> GRUENE+SPD              -5.7
+   Hessen                  CDU+GRUENE             -> CDU+GRUENE              -4.6
+   Mecklenburg-Vorpommern  CDU+SPD                -> CDU+SPD                 -8.5
+   Niedersachsen           GRUENE+SPD             -> CDU+SPD                -11.3
+   Nordrhein-Westfalen     GRUENE+SPD             -> CDU+FDP                 -3.2
+   Rheinland-Pfalz         GRUENE+SPD             -> FDP+GRUENE+SPD         -14.1
+   Saarland                CDU+SPD                -> CDU+SPD                 -8.4
+   Sachsen                 CDU+FDP                -> CDU+SPD                 -9.0
+   Sachsen-Anhalt          CDU+SPD                -> CDU+GRUENE+SPD         -10.3
+   Schleswig-Holstein      GRUENE+SPD             -> CDU+FDP+GRUENE         -11.3
+   Thüringen               CDU+SPD                -> GRUENE+LINKE+SPD        -0.7
+   government unchanged   -6.5 [-9.0, -4.1] p 0.002 falls 5/5 | changed   -7.7 [-10.8, -4.7] p 0.000 falls 11/11

@@ -1,0 +1,12 @@
+State parliaments  Criticised   Other opposition parties                   comparison  64.8  AfD  86.8  gap +22.0 [+19.0, +25.0]  parliaments 16
+State parliaments  Criticised   CDU/CSU or SPD in opposition               comparison  67.6  AfD  86.8  gap +19.1 [+15.2, +23.1]  parliaments 14
+State parliaments  Criticised   Governing parties, named by the opposition comparison  78.4  AfD  85.3  gap  +7.0 [ +2.7, +11.3]  parliaments 16
+State parliaments  Hostile tone Other opposition parties                   comparison  32.4  AfD  65.7  gap +33.3 [+29.3, +37.4]  parliaments 16
+State parliaments  Hostile tone CDU/CSU or SPD in opposition               comparison  37.1  AfD  65.5  gap +28.5 [+22.9, +34.0]  parliaments 14
+State parliaments  Hostile tone Governing parties, named by the opposition comparison  49.2  AfD  62.7  gap +13.5 [ +8.5, +18.4]  parliaments 16
+Federal parliament Criticised   Other opposition parties                   comparison  72.3  AfD  89.1  gap +16.7 mentions 16093, 8238
+Federal parliament Criticised   CDU/CSU or SPD in opposition               comparison  79.0  AfD  89.1  gap +10.1 mentions 5836, 8238
+Federal parliament Criticised   Governing parties, named by the opposition comparison  85.1  AfD  87.3  gap  +2.2 mentions 10365, 2886
+Federal parliament Hostile tone Other opposition parties                   comparison  42.0  AfD  73.8  gap +31.8 mentions 16093, 8238
+Federal parliament Hostile tone CDU/CSU or SPD in opposition               comparison  53.5  AfD  73.8  gap +20.3 mentions 5836, 8238
+Federal parliament Hostile tone Governing parties, named by the opposition comparison  56.8  AfD  73.7  gap +16.9 mentions 10365, 2886

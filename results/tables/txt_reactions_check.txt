@@ -1,0 +1,6 @@
+Rules found applause from the party: the model agrees in 99.1 percent of 1,500
+Rules found no applause from a seated party: the model sees applause in 2.1 percent of 1,135
+Interjections read by hand: 197 of 200 assigned to the right party
+  error: names the party the interjection is addressed to
+  error: names the party the interjection is addressed to
+  error: title of a motion, not an interjection

@@ -1,0 +1,2 @@
+Left–right: -0.078 [-0.117, -0.038], 16 parliaments, smaller in 13, larger in 3
+Immigration: +0.104 [+0.038, +0.171], 16 parliaments, smaller in 4, larger in 12

@@ -1,0 +1,18 @@
+(a) Criticised             AfD                         86.8 [ 84.8,  88.8]  parliaments 15
+(a) Hostile tone           AfD                         63.3 [ 59.8,  66.8]  parliaments 15
+(a) Personal               AfD                         60.8 [ 57.7,  63.8]  parliaments 15
+(a) Criticised             Other established parties   60.9 [ 57.3,  64.6]  parliaments 16
+(a) Hostile tone           Other established parties   35.7 [ 31.1,  40.3]  parliaments 16
+(a) Personal               Other established parties   35.2 [ 30.7,  39.6]  parliaments 16
+(b) Policy criticism       AfD                         94.3 [ 92.8,  95.9]  parliaments 15
+(b) Performance criticism  AfD                         86.0 [ 84.2,  87.8]  parliaments 15
+(b) Integrity accusation   AfD                         54.1 [ 49.3,  58.9]  parliaments 15
+(b) Insult                 AfD                         56.2 [ 52.2,  60.1]  parliaments 15
+(b) Ridicule               AfD                         84.1 [ 81.1,  87.0]  parliaments 15
+(b) Personal abuse         AfD                         43.7 [ 40.2,  47.2]  parliaments 15
+(b) Policy criticism       Other established parties   95.7 [ 95.0,  96.3]  parliaments 16
+(b) Performance criticism  Other established parties   82.3 [ 79.0,  85.5]  parliaments 16
+(b) Integrity accusation   Other established parties   45.5 [ 40.3,  50.8]  parliaments 16
+(b) Insult                 Other established parties   26.8 [ 22.1,  31.5]  parliaments 16
+(b) Ridicule               Other established parties   64.6 [ 59.0,  70.2]  parliaments 16
+(b) Personal abuse         Other established parties   17.1 [ 13.8,  20.5]  parliaments 16

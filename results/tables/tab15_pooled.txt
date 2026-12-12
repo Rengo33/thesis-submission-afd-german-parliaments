@@ -1,0 +1,9 @@
+                 parties       scale       component change         interval  parliaments
+five established parties  Left-right Common movement -0.026 [-0.086, +0.034]           16
+five established parties  Left-right        Distance -0.040 [-0.112, +0.032]           16
+five established parties Immigration Common movement +0.017 [-0.084, +0.119]           15
+five established parties Immigration        Distance -0.012 [-0.087, +0.063]           15
+   with the Freie Wähler  Left-right Common movement -0.018 [-0.083, +0.047]           16
+   with the Freie Wähler  Left-right        Distance -0.029 [-0.107, +0.049]           16
+   with the Freie Wähler Immigration Common movement +0.023 [-0.079, +0.126]           15
+   with the Freie Wähler Immigration        Distance -0.003 [-0.078, +0.072]           15

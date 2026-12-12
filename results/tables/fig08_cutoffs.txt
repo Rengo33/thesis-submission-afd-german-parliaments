@@ -1,0 +1,21 @@
+Step 2: Jev against ChatGPT and Claude, 400 speeches (Jev's answers for 399), without the speaker's own party
+cutoff with the highest kappa against the cases on which both chat LLMs agree; kappa_chatgpt, kappa_claude and
+kappa_chatgpt_claude on all cases; shares of pairs coded yes on the agreed cases
+
+                        measure  speeches  cases  disagree  cutoff  kappa  kappa_chatgpt  kappa_claude  kappa_chatgpt_claude  share_llms  share_jev
+                      Criticism       399    786        36    0.50  0.865          0.831         0.812                 0.896       0.680      0.677
+                   Hostile tone       399    786        62    0.45  0.800          0.742         0.732                 0.839       0.425      0.438
+             Personal criticism       399    786        61    0.55  0.800          0.743         0.730                 0.842       0.423      0.430
+       Can be placed left-right       399    399        61    0.90  0.750          0.600         0.673                 0.686       0.624      0.556
+Takes a position on immigration       399    399         9    0.70  0.928          0.847         0.902                 0.879       0.095      0.103
+
+Cutoff chosen on a random half of the speeches (200 draws), kappa on the other half
+           measure  best_median  best_p10  best_p90  kappa_other_half_best  kappa_other_half_used
+         Criticism         0.50      0.45      0.55                  0.852                  0.865
+      Hostile tone         0.45      0.40      0.45                  0.793                  0.801
+Personal criticism         0.55      0.55      0.55                  0.791                  0.801
+
+Hostile tone towards the AfD and towards other parties (agreed cases, percent of pairs with hostile tone)
+       target  pairs  kappa  percent_llms  percent_jev
+          AfD     77   0.60         71.43        67.53
+other parties    647   0.81         39.10        40.96

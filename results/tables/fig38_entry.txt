@@ -1,0 +1,23 @@
+Error of Jev's share (Jev minus reference, percentage points), before and after entry
+reference            measure  n_before  n_after  error_before  error_after  change    low  high
+   step 2          Criticism       357      393         -0.84         0.25    1.09  -2.27  4.62
+   step 3          Criticism        81       64         -3.70         3.12    6.83  -4.47 18.68
+   step 2       Hostile tone       341      383          3.23        -0.52   -3.75  -8.71  1.13
+   step 3       Hostile tone        81       64          0.00        -1.56   -1.56 -17.71 14.45
+   step 2 Personal criticism       340      385          1.18         0.26   -0.92  -6.08  4.23
+   step 3 Personal criticism        81       64         -3.70        -6.25   -2.55 -17.84 13.86
+
+Precision and recall by period
+reference            measure period   n  precision  recall  kappa
+   step 2          Criticism before 357      0.959   0.947  0.852
+   step 2          Criticism  after 393      0.959   0.962  0.878
+   step 3          Criticism before  81      0.920   0.868  0.707
+   step 3          Criticism  after  64      0.918   0.957  0.750
+   step 2       Hostile tone before 341      0.845   0.912  0.789
+   step 2       Hostile tone  after 383      0.899   0.889  0.810
+   step 3       Hostile tone before  81      0.731   0.731  0.603
+   step 3       Hostile tone  after  64      0.794   0.771  0.528
+   step 2 Personal criticism before 340      0.864   0.890  0.793
+   step 2 Personal criticism  after 385      0.890   0.895  0.805
+   step 3 Personal criticism before  81      0.760   0.679  0.580
+   step 3 Personal criticism  after  64      0.839   0.743  0.564

@@ -1,0 +1,20 @@
+state parliaments: sittings                                                             6,770   thesis: about 6,800
+state parliaments: contributions                                                      665,137   thesis: about 665,000
+contributions under 100 words: share of contributions                                   24.1%   thesis: about a quarter
+contributions under 100 words: share of words                                            2.4%   thesis: just over two percent
+government speeches of 100+ words without a party                                        2.8%   thesis: about three percent
+removed by the two attribution checks                                                   2.61%   thesis: 2.6 percent
+  in the year before entry                                                              2.63%   thesis: 2.6 percent
+  in the year after entry                                                               2.19%   thesis: 2.2 percent
+identical speeches removed as copies                                                       26   thesis: 26
+eligible contributions, state parliaments                                             452,526   thesis: about 453,000
+  share of all contributions                                                            68.0%   thesis: 68 percent
+  by government members                                                                89,808   thesis: about 90,000
+  by members of parliament (analysis sample)                                          362,718   thesis: 363,000
+governing parties' speeches given by their members of parliament                        62.7%   thesis: almost two thirds
+entry sample: speeches                                                                 40,865   thesis: about 41,000
+entry sample: speeches by the established parties                                      36,801   thesis: about 37,000
+speeches of 50-99 words naming another established party                                 7.3%   thesis: fewer than one in ten
+speeches of 100+ words naming another established party                                 51.8%   thesis: about half
+federal parliament: eligible speeches                                                 103,899   thesis: about 104,000
+federal parliament: by members of parliament                                           92,465   thesis: about 92,000

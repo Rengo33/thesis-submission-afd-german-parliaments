@@ -1,0 +1,28 @@
+361 members in 16 parliaments; by party {'CDU': 106, 'SPD': 106, 'GRUENE': 64, 'LINKE': 53, 'FDP': 32}
+
+AfD criticised, by group (least to most combative):
+ mean  half  parliaments  members  before
+ 83.2   3.7           14       91    26.0
+ 87.9   3.3           15       90    47.7
+ 86.8   2.8           14       90    60.3
+ 86.1   3.7           12       90    76.7
+
+AfD hostile, by group (least to most combative):
+ mean  half  parliaments  members  before
+ 60.5   6.9           14       91    26.0
+ 67.3   4.7           15       90    47.7
+ 64.8   4.1           14       90    60.3
+ 68.6   6.9           12       90    76.7
+
+established parties hostile, by group (least to most combative):
+ mean  half  parliaments  members  before
+ 35.8   8.9           14       91    26.0
+ 40.6   5.2           15       90    47.7
+ 48.7   6.5           14       90    60.3
+ 58.1   5.7           12       90    76.7
+
+Slopes within party and parliament (per unit of the pre-entry share):
+  AfD criticised: +0.038 [-0.047, +0.123], 15 parliaments
+  AfD hostile: +0.241 [+0.092, +0.390], 15 parliaments
+  established parties hostile: +0.443 [+0.323, +0.564], 15 parliaments
+  established hostile minus AfD hostile: +0.202 [+0.047, +0.357], 15 parliaments

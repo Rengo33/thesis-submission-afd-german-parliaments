@@ -1,0 +1,27 @@
+H1a: year after minus year before entry, percentage points; t intervals over parliaments; difference to the
+ordinary elections: Welch. Ordinary elections: 16 in 14 parliaments.
+
+criticise | name, level before -> after: 80.0 -> 72.6
+Main result                      entry   -7.4 [-9.4, -5.3] p 0.000 falls 16/16 | ordinary   -1.0 [-4.3, +2.3] p 0.541 falls 9/16 | difference   -6.4 [-10.2, -2.6] p 0.002
+   State jackknife: -6.39 [-10.63, -2.14], SE 1.99, t(15), p 0.0059
+   per parliament: Rhineland-Palatinate -14.1 Schleswig-Holstein -11.3 Lower Saxony -11.3 Saxony-Anhalt -10.3 Baden-Württemberg -10.3 Saxony -9.0 Bavaria -8.5 Mecklenburg-W. Pomerania -8.5 Saarland -8.4 Brandenburg -6.9 Hamburg -5.7 Hesse -4.6 Bremen -4.4 North Rhine-Westphalia -3.2 Berlin -0.7 Thuringia -0.7
+name another established party   entry   -3.0 [-7.0, +1.0] p 0.132 falls 11/16 | ordinary   +1.4 [-3.7, +6.5] p 0.575 falls 7/16 | difference   -4.4 [-10.6, +1.9] p 0.162
+share of all speeches criticising entry   -5.9 [-9.4, -2.4] p 0.003 falls 13/16 | ordinary   +0.5 [-5.3, +6.3] p 0.856 falls 8/16 | difference   -6.4 [-12.9, +0.1] p 0.053
+
+Which parties are counted
+Parties seated in both years     entry   -6.9 [-9.9, -3.9] p 0.000 falls 13/15 | ordinary   -0.6 [-4.1, +2.9] p 0.731 falls 8/16 | difference   -6.3 [-10.7, -1.9] p 0.006
+   without CDU    as a speaker   entry   -8.1 [-10.3, -6.0] p 0.000 falls 15/15
+   without SPD    as a speaker   entry   -7.0 [-9.7, -4.3] p 0.000 falls 15/15
+   without GRUENE as a speaker   entry   -6.5 [-9.2, -3.9] p 0.000 falls 15/16
+   without LINKE  as a speaker   entry   -7.7 [-10.5, -5.0] p 0.000 falls 14/15
+   without FDP    as a speaker   entry   -7.6 [-9.9, -5.2] p 0.000 falls 15/16
+   without FW     as a speaker   entry   -7.4 [-9.5, -5.3] p 0.000 falls 16/16
+
+Which people are counted
+Same members in both years       entry   -8.2 [-11.4, -5.0] p 0.000 falls 14/15 | ordinary   +1.0 [-3.2, +5.1] p 0.629 falls 5/16 | difference   -9.2 [-14.2, -4.1] p 0.001
+   members: 346 at entry, 346 at ordinary elections
+With government members, level: 78.3 -> 70.7
+With government members          entry   -7.5 [-9.4, -5.7] p 0.000 falls 16/16 | ordinary   -0.8 [-3.9, +2.2] p 0.570 falls 8/16 | difference   -6.7 [-10.2, -3.3] p 0.000
+
+Narrower group
+Four larger parties only         entry   -8.3 [-11.6, -4.9] p 0.000 falls 14/16 | ordinary   -1.6 [-5.1, +1.9] p 0.332 falls 9/16 | difference   -6.6 [-11.2, -2.0] p 0.007

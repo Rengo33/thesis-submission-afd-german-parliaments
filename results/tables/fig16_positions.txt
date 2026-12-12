@@ -1,0 +1,13 @@
+scale                     row  change    low  high  parliaments
+   lr All established parties  -0.026 -0.086 0.034           16
+   lr                 CDU/CSU  -0.060 -0.193 0.073           16
+   lr                     SPD  -0.014 -0.073 0.044           16
+   lr                  Greens   0.028 -0.025 0.080           14
+   lr               Die Linke  -0.008 -0.031 0.015           10
+   lr                     FDP  -0.128 -0.294 0.038            6
+  imm All established parties   0.017 -0.084 0.119           15
+  imm                 CDU/CSU  -0.029 -0.227 0.169           15
+  imm                     SPD   0.047 -0.075 0.170           16
+  imm                  Greens   0.049 -0.012 0.110           14
+  imm               Die Linke   0.005 -0.076 0.087            9
+  imm                     FDP  -0.083 -0.336 0.170            6

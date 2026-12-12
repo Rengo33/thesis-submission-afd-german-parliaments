@@ -1,0 +1,25 @@
+95% intervals of the H1a first-year estimate under departures from parallel trends (HonestDiD)
+kind: original = parallel trends; rm = relative magnitude Mbar; sd = smoothness M (pp per quarter)
+
+   none      original   0.00   -13.12 to   -4.54
+   none      rm         0.25   -14.85 to   -2.41
+   none      rm         0.50   -17.40 to   +0.04
+   none      rm         0.75   -20.20 to   +2.67
+   none      rm         1.00   -23.09 to   +5.39
+   none      sd         0.00   -22.92 to   -0.57
+   none      sd         0.10   -23.36 to   -0.13
+   none      sd         0.20   -23.80 to   +0.22
+   none      sd         0.30   -24.25 to   +0.68
+   none      sd         0.50   -25.06 to   +1.53
+   none      sd         1.00   -27.29 to   +3.76
+   calendar  original   0.00   -11.67 to   -0.27
+   calendar  rm         0.25   -14.49 to   +3.43
+   calendar  rm         0.50   -18.80 to   +8.32
+   calendar  rm         0.75   -24.03 to  +13.79
+   calendar  rm         1.00   -29.62 to  +19.49
+   calendar  sd         0.00   -17.86 to   +2.15
+   calendar  sd         0.10   -18.37 to   +2.64
+   calendar  sd         0.20   -18.76 to   +3.02
+   calendar  sd         0.30   -19.16 to   +3.52
+   calendar  sd         0.50   -20.09 to   +4.43
+   calendar  sd         1.00   -22.31 to   +6.64

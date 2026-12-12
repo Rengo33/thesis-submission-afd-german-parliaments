@@ -1,0 +1,5 @@
+Step 3: left-right position (0 strong left, 4 strong right), 80 speeches
+placed by the author: 44, by Jev: 26, by both: 26
+correlation 0.858, mean absolute gap 0.297, mean author 1.115, mean Jev 1.271, Jev minus author +0.156
+before entry: 13 speeches, Jev minus author +0.145
+after entry: 13 speeches, Jev minus author +0.167

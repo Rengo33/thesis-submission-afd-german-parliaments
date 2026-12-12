@@ -1,0 +1,595 @@
+{
+  "version": "2026-10-26",
+  "source_url": "https://www.bundeswahlleiterin.de/dam/jcr/a333e523-0717-42ad-a772-d5ad7e7e97cc/ltw_erg_gesamt.pdf",
+  "source_pages": "108–114 (printed and PDF pages agree)",
+  "source_pdf_sha256": "dbaf0e891e21592b999bd0626be051df8db4d4ec70dd20c105d9b8c1c77ee02d",
+  "source_text_sha256": "a8ee04187bdfa547451348a4ccbe48a9d447377af21ae49cb9d9bd5efd7086b1",
+  "scope": "Elected-seat snapshots in the immediately preceding and first AfD-entry legislatures. Structural planning proxy, not a dated membership or speech census.",
+  "map_start": "2014-04-01",
+  "map_end_exclusive": "2019-01-01",
+  "notes": [
+    "GRÜNE, GRÜNE/B90 and GRÜNE/GAL map to GRUENE; FDP regional labels map to FDP; Die Linke maps to LINKE. Original rows retain source footnotes.",
+    "CDU and CSU remain distinct; CDU_CSU is an additional analytical scenario.",
+    "Pre/post classification uses the first constituting sitting, not election day. Seat snapshots are mapped to sitting intervals for planning; legal term starts, defections, individual MPs and government guest speakers are not audited.",
+    "The map begins at the earliest candidate baseline quarter (2014Q2); this is not a chosen corpus or pre-trend start date.",
+    "No subsequent election occurs before map_end_exclusive. Add later terms before evaluating representation beyond this bound."
+  ],
+  "states": [
+    {
+      "state": "Sachsen",
+      "first_sitting": "2014-09-29",
+      "sitting_source": "https://www.landtag.sachsen.de/data/xml/sitzungskalender/Plenum_6-1.pdf",
+      "previous": {
+        "election": "2009-08-30",
+        "seats": {
+          "CDU": 58,
+          "SPD": 14,
+          "GRUENE": 9,
+          "AfD": 0,
+          "FDP": 14,
+          "LINKE": 29,
+          "CSU": 0
+        },
+        "total_seats": 132,
+        "source_page": 113,
+        "source_row": "30.08.2009             132              41              58           14              9               –       14         29 2        NPD            8"
+      },
+      "entry": {
+        "election": "2014-08-31",
+        "seats": {
+          "CDU": 59,
+          "SPD": 18,
+          "GRUENE": 8,
+          "AfD": 14,
+          "FDP": 0,
+          "LINKE": 27,
+          "CSU": 0
+        },
+        "total_seats": 126,
+        "source_page": 113,
+        "source_row": "31.08.2014             126              40              59           18              8              14        –         27           –             –"
+      },
+      "next_election": "2019-09-01"
+    },
+    {
+      "state": "Brandenburg",
+      "first_sitting": "2014-10-08",
+      "sitting_source": "https://www.landtag.brandenburg.de/de/meldungen/der_1._%28konstituierenden%29_sitzung_des_landtages_brandenburg/8617",
+      "previous": {
+        "election": "2009-09-27",
+        "seats": {
+          "CDU": 19,
+          "SPD": 31,
+          "GRUENE": 5,
+          "AfD": 0,
+          "FDP": 7,
+          "LINKE": 26,
+          "CSU": 0
+        },
+        "total_seats": 88,
+        "source_page": 109,
+        "source_row": "27.09.2009               88            34             19            31          5               –               7              26 4            –                  –"
+      },
+      "entry": {
+        "election": "2014-09-14",
+        "seats": {
+          "CDU": 21,
+          "SPD": 30,
+          "GRUENE": 6,
+          "AfD": 11,
+          "FDP": 0,
+          "LINKE": 17,
+          "CSU": 0
+        },
+        "total_seats": 88,
+        "source_page": 109,
+        "source_row": "14.09.2014               88            30             21            30          6              11               –              17      BVB/FREIE WÄHLER           3"
+      },
+      "next_election": "2019-09-01"
+    },
+    {
+      "state": "Thüringen",
+      "first_sitting": "2014-10-14",
+      "sitting_source": "https://parldok.thueringer-landtag.de/ParlDok/dokument/53581/1-plenarsitzung.pdf",
+      "previous": {
+        "election": "2009-08-30",
+        "seats": {
+          "CDU": 30,
+          "SPD": 18,
+          "GRUENE": 6,
+          "AfD": 0,
+          "FDP": 7,
+          "LINKE": 27,
+          "CSU": 0
+        },
+        "total_seats": 88,
+        "source_page": 114,
+        "source_row": "30.08.2009                88            34         30             18               6               –        7          27 2     –               –"
+      },
+      "entry": {
+        "election": "2014-09-14",
+        "seats": {
+          "CDU": 34,
+          "SPD": 12,
+          "GRUENE": 6,
+          "AfD": 11,
+          "FDP": 0,
+          "LINKE": 28,
+          "CSU": 0
+        },
+        "total_seats": 91,
+        "source_page": 114,
+        "source_row": "14.09.2014                91            35         34             12               6              11        –          28       –               –"
+      },
+      "next_election": "2019-10-27"
+    },
+    {
+      "state": "Hamburg",
+      "first_sitting": "2015-03-02",
+      "sitting_source": "https://www.luewu.de/wp-content/uploads/2025/07/AANZ_HH_2017-44.pdf",
+      "previous": {
+        "election": "2011-02-20",
+        "seats": {
+          "CDU": 28,
+          "SPD": 62,
+          "GRUENE": 14,
+          "AfD": 0,
+          "FDP": 9,
+          "LINKE": 8,
+          "CSU": 0
+        },
+        "total_seats": 121,
+        "source_page": 110,
+        "source_row": "20.02.2011              121            47              28          62        14              –                9                 8           –              –"
+      },
+      "entry": {
+        "election": "2015-02-15",
+        "seats": {
+          "CDU": 20,
+          "SPD": 58,
+          "GRUENE": 15,
+          "AfD": 8,
+          "FDP": 9,
+          "LINKE": 11,
+          "CSU": 0
+        },
+        "total_seats": 121,
+        "source_page": 110,
+        "source_row": "15.02.2015 2            121            47              20          58        15              8                9                11 3         –              –"
+      },
+      "next_election": "2020-02-23"
+    },
+    {
+      "state": "Bremen",
+      "first_sitting": "2015-07-01",
+      "sitting_source": "https://www.gruene-fraktion-bremen.de/fileadmin/bremen/homepage/0-BBue/Protokolle/L-Plenarprotokoll-19-01.pdf",
+      "previous": {
+        "election": "2011-05-22",
+        "seats": {
+          "CDU": 20,
+          "SPD": 36,
+          "GRUENE": 21,
+          "AfD": 0,
+          "FDP": 0,
+          "LINKE": 5,
+          "CSU": 0
+        },
+        "total_seats": 83,
+        "source_page": 109,
+        "source_row": "22.05.2011               83            36             20            36         21               –               –               5               BIW               1"
+      },
+      "entry": {
+        "election": "2015-05-10",
+        "seats": {
+          "CDU": 20,
+          "SPD": 30,
+          "GRUENE": 14,
+          "AfD": 4,
+          "FDP": 6,
+          "LINKE": 8,
+          "CSU": 0
+        },
+        "total_seats": 83,
+        "source_page": 109,
+        "source_row": "10.05.2015               83            28             20            30         14               4               6               8               BIW               1"
+      },
+      "next_election": "2019-05-26"
+    },
+    {
+      "state": "Baden-Württemberg",
+      "first_sitting": "2016-05-11",
+      "sitting_source": "https://www.landtag-bw.de/resource/blob/232640/0462eb5c868cdca3106313068a20e67a/16_0001_11052016.pdf",
+      "previous": {
+        "election": "2011-03-27",
+        "seats": {
+          "CDU": 60,
+          "SPD": 35,
+          "GRUENE": 36,
+          "AfD": 0,
+          "FDP": 7,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 138,
+        "source_page": 108,
+        "source_row": "27.03.2011            138              25             60           35           36              –              7                –              –                   –"
+      },
+      "entry": {
+        "election": "2016-03-13",
+        "seats": {
+          "CDU": 42,
+          "SPD": 19,
+          "GRUENE": 47,
+          "AfD": 23,
+          "FDP": 12,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 143,
+        "source_page": 108,
+        "source_row": "13.03.2016            143              35             42           19           47             23             12                –              –                   –"
+      },
+      "next_election": "2021-03-14"
+    },
+    {
+      "state": "Rheinland-Pfalz",
+      "first_sitting": "2016-05-18",
+      "sitting_source": "https://www.rlp.de/service/pressemitteilungen/detail/erste-plenarsitzung",
+      "previous": {
+        "election": "2011-03-27",
+        "seats": {
+          "CDU": 41,
+          "SPD": 42,
+          "GRUENE": 18,
+          "AfD": 0,
+          "FDP": 0,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 101,
+        "source_page": 112,
+        "source_row": "27.03.2011           101            42             41             42             18              –          –            –           –             –"
+      },
+      "entry": {
+        "election": "2016-03-13",
+        "seats": {
+          "CDU": 35,
+          "SPD": 39,
+          "GRUENE": 6,
+          "AfD": 14,
+          "FDP": 7,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 101,
+        "source_page": 112,
+        "source_row": "13.03.2016           101            36             35             39              6             14          7            –           –             –"
+      },
+      "next_election": "2021-03-14"
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "first_sitting": "2016-04-12",
+      "sitting_source": "https://www.landtag.sachsen-anhalt.de/2016/amtliches-endergebnis-der-wahl-steht-nun-fest/konstituierende-sitzung-findet-am-12-april-statt",
+      "previous": {
+        "election": "2011-03-20",
+        "seats": {
+          "CDU": 41,
+          "SPD": 26,
+          "GRUENE": 9,
+          "AfD": 0,
+          "FDP": 0,
+          "LINKE": 29,
+          "CSU": 0
+        },
+        "total_seats": 105,
+        "source_page": 114,
+        "source_row": "20.03.2011              105             33         41             26               9               –        –          29       –               –"
+      },
+      "entry": {
+        "election": "2016-03-13",
+        "seats": {
+          "CDU": 30,
+          "SPD": 11,
+          "GRUENE": 5,
+          "AfD": 25,
+          "FDP": 0,
+          "LINKE": 16,
+          "CSU": 0
+        },
+        "total_seats": 87,
+        "source_page": 114,
+        "source_row": "13.03.2016               87             23         30             11               5              25        –          16       –               –"
+      },
+      "next_election": "2021-06-06"
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "first_sitting": "2016-10-04",
+      "sitting_source": "https://www.landtag-mv.de/aktuelles/artikel/konstituierende-sitzung-des-landtages-mecklenburg-vorpommern-am-4-oktober-2016",
+      "previous": {
+        "election": "2011-09-04",
+        "seats": {
+          "CDU": 18,
+          "SPD": 27,
+          "GRUENE": 7,
+          "AfD": 0,
+          "FDP": 0,
+          "LINKE": 14,
+          "CSU": 0
+        },
+        "total_seats": 71,
+        "source_page": 111,
+        "source_row": "04.09.2011 1             71           20                18       27              7               –               –            14      NPD             5"
+      },
+      "entry": {
+        "election": "2016-09-04",
+        "seats": {
+          "CDU": 16,
+          "SPD": 26,
+          "GRUENE": 0,
+          "AfD": 18,
+          "FDP": 0,
+          "LINKE": 11,
+          "CSU": 0
+        },
+        "total_seats": 71,
+        "source_page": 111,
+        "source_row": "04.09.2016               71           18                16       26              –              18               –            11       –              –"
+      },
+      "next_election": "2021-09-26"
+    },
+    {
+      "state": "Berlin",
+      "first_sitting": "2016-10-27",
+      "sitting_source": "https://www.parlament-berlin.de/ados/18/IIIPlen/protokoll/plen18-001-pp.pdf",
+      "previous": {
+        "election": "2011-09-18",
+        "seats": {
+          "CDU": 39,
+          "SPD": 47,
+          "GRUENE": 29,
+          "AfD": 0,
+          "FDP": 0,
+          "LINKE": 19,
+          "CSU": 0
+        },
+        "total_seats": 149,
+        "source_page": 109,
+        "source_row": "18.09.2011              149            52            39             47         29               –               –              19            PIRATEN             15"
+      },
+      "entry": {
+        "election": "2016-09-18",
+        "seats": {
+          "CDU": 31,
+          "SPD": 38,
+          "GRUENE": 27,
+          "AfD": 25,
+          "FDP": 12,
+          "LINKE": 27,
+          "CSU": 0
+        },
+        "total_seats": 160,
+        "source_page": 109,
+        "source_row": "18.09.2016              160            53            31             38         27              25              12              27               –                 –"
+      },
+      "next_election": "2021-09-26"
+    },
+    {
+      "state": "Saarland",
+      "first_sitting": "2017-04-25",
+      "sitting_source": "https://web.archive.org/web/20170426060443if_/https://www.landtag-saar.de/Dokumente/Tagesordnung/TO-16_01-nrw.pdf",
+      "previous": {
+        "election": "2012-03-25",
+        "seats": {
+          "CDU": 19,
+          "SPD": 17,
+          "GRUENE": 2,
+          "AfD": 0,
+          "FDP": 0,
+          "LINKE": 9,
+          "CSU": 0
+        },
+        "total_seats": 51,
+        "source_page": 113,
+        "source_row": "25.03.2012              51              20              19           17              2               –        –          9       PIRATEN           4"
+      },
+      "entry": {
+        "election": "2017-03-26",
+        "seats": {
+          "CDU": 24,
+          "SPD": 17,
+          "GRUENE": 0,
+          "AfD": 3,
+          "FDP": 0,
+          "LINKE": 7,
+          "CSU": 0
+        },
+        "total_seats": 51,
+        "source_page": 113,
+        "source_row": "26.03.2017              51              18              24           17              –               3        –          7          –              –"
+      },
+      "next_election": "2022-03-27"
+    },
+    {
+      "state": "Schleswig-Holstein",
+      "first_sitting": "2017-06-06",
+      "sitting_source": "https://www.landtag.ltsh.de/nachrichten/17_06_vereidigung/",
+      "previous": {
+        "election": "2012-05-06",
+        "seats": {
+          "CDU": 22,
+          "SPD": 22,
+          "GRUENE": 10,
+          "AfD": 0,
+          "FDP": 6,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 69,
+        "source_page": 114,
+        "source_row": "06.05.2012                69            22         22             22              10               –        6           –     PIRATEN           6"
+      },
+      "entry": {
+        "election": "2017-05-07",
+        "seats": {
+          "CDU": 25,
+          "SPD": 21,
+          "GRUENE": 10,
+          "AfD": 5,
+          "FDP": 9,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 73,
+        "source_page": 114,
+        "source_row": "07.05.2017                73            22         25             21              10               5        9           –       SSW             3"
+      },
+      "next_election": "2022-05-08"
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "first_sitting": "2017-06-01",
+      "sitting_source": "https://www.landtag.nrw.de/files/live/sites/landtag-r20/files/Internet/II.A.3/II.1/Publikationen/files/Wahlr%C3%BCckblick%2018-WP%20scr.pdf",
+      "previous": {
+        "election": "2012-05-13",
+        "seats": {
+          "CDU": 67,
+          "SPD": 99,
+          "GRUENE": 29,
+          "AfD": 0,
+          "FDP": 22,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 237,
+        "source_page": 112,
+        "source_row": "13.05.2012           237            71             67            99              29              –         22            –       PIRATEN          20"
+      },
+      "entry": {
+        "election": "2017-05-14",
+        "seats": {
+          "CDU": 72,
+          "SPD": 69,
+          "GRUENE": 14,
+          "AfD": 16,
+          "FDP": 28,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 199,
+        "source_page": 112,
+        "source_row": "14.05.2017           199            54             72            69              14             16         28            –          –              –"
+      },
+      "next_election": "2022-05-15"
+    },
+    {
+      "state": "Niedersachsen",
+      "first_sitting": "2017-11-14",
+      "sitting_source": "https://www.landtag-niedersachsen.de/parlamentsdokumente/steno/18_wp/endber001.pdf",
+      "previous": {
+        "election": "2013-01-20",
+        "seats": {
+          "CDU": 54,
+          "SPD": 49,
+          "GRUENE": 20,
+          "AfD": 0,
+          "FDP": 14,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 137,
+        "source_page": 111,
+        "source_row": "20.01.2013              137           40                54       49             20               –              14             –       –              –"
+      },
+      "entry": {
+        "election": "2017-10-15",
+        "seats": {
+          "CDU": 50,
+          "SPD": 55,
+          "GRUENE": 12,
+          "AfD": 9,
+          "FDP": 11,
+          "LINKE": 0,
+          "CSU": 0
+        },
+        "total_seats": 137,
+        "source_page": 111,
+        "source_row": "15.10.2017              137           38                50       55             12               9              11             –       –              –"
+      },
+      "next_election": "2022-10-09"
+    },
+    {
+      "state": "Bayern",
+      "first_sitting": "2018-11-05",
+      "sitting_source": "https://www.bayern.landtag.de/aktuelles/presse/pressemitteilungen/pressemitteilungen-2018/ilse-aigner-zur-landtagspraesidentin-gewaehlt-konstituierende-sitzung-des-18-bayerischen-landtags/",
+      "previous": {
+        "election": "2013-09-15",
+        "seats": {
+          "CSU": 101,
+          "SPD": 42,
+          "GRUENE": 18,
+          "AfD": 0,
+          "FDP": 0,
+          "LINKE": 0,
+          "CDU": 0
+        },
+        "total_seats": 180,
+        "source_page": 108,
+        "source_row": "15.09.2013            180              53            101           42           18              –              –                –      FREIE WÄHLER               19"
+      },
+      "entry": {
+        "election": "2018-10-14",
+        "seats": {
+          "CSU": 85,
+          "SPD": 22,
+          "GRUENE": 38,
+          "AfD": 22,
+          "FDP": 11,
+          "LINKE": 0,
+          "CDU": 0
+        },
+        "total_seats": 205,
+        "source_page": 108,
+        "source_row": "14.10.2018            205              55             85           22           38             22             11                –      FREIE WÄHLER               27"
+      },
+      "next_election": "2023-10-08"
+    },
+    {
+      "state": "Hessen",
+      "first_sitting": "2019-01-18",
+      "sitting_source": "https://starweb.hessen.de/cache/PLPR/20/1/00001.pdf",
+      "previous": {
+        "election": "2013-09-22",
+        "seats": {
+          "CDU": 47,
+          "SPD": 37,
+          "GRUENE": 14,
+          "AfD": 0,
+          "FDP": 6,
+          "LINKE": 6,
+          "CSU": 0
+        },
+        "total_seats": 110,
+        "source_page": 111,
+        "source_row": "22.09.2013              110           35                47       37             14               –               6             6        –             –"
+      },
+      "entry": {
+        "election": "2018-10-28",
+        "seats": {
+          "CDU": 40,
+          "SPD": 29,
+          "GRUENE": 29,
+          "AfD": 19,
+          "FDP": 11,
+          "LINKE": 9,
+          "CSU": 0
+        },
+        "total_seats": 137,
+        "source_page": 111,
+        "source_row": "28.10.2018              137           46                40       29             29              19              11             9        –             –"
+      },
+      "next_election": "2023-10-08"
+    }
+  ]
+}

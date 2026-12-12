@@ -1,0 +1,24 @@
+(a) H1a, West: -8.2 [-10.7, -5.6], 10 parliaments
+(a) H1a, East: -6.0 [-10.5, -1.5], 6 parliaments
+(b) hostile mentions of the AfD, West: CDU/CSU 58.2 (n 9), SPD 69.5 (n 9), Greens 69.4 (n 8), Die Linke 57.5 (n 3), FDP 56.8 (n 8)
+(b) hostile mentions of the AfD, East: CDU/CSU 46.8 (n 6), SPD 72.4 (n 6), Greens 70.3 (n 5), Die Linke 67.5 (n 6), FDP 29.4 (n 1)
+(c) AfD share of speeches, West: mean over parliaments 16.6, pooled 16.3
+(c) AfD share of speeches, East: mean over parliaments 21.6, pooled 21.8
+
+H1a by parliament:
+Baden-Württemberg        -10.29
+Bayern                    -8.51
+Berlin                    -0.70
+Brandenburg               -6.86
+Bremen                    -4.39
+Hamburg                   -5.66
+Hessen                    -4.61
+Mecklenburg-Vorpommern    -8.49
+Niedersachsen            -11.27
+Nordrhein-Westfalen       -3.23
+Rheinland-Pfalz          -14.07
+Saarland                  -8.36
+Sachsen                   -9.02
+Sachsen-Anhalt           -10.33
+Schleswig-Holstein       -11.32
+Thüringen                 -0.69

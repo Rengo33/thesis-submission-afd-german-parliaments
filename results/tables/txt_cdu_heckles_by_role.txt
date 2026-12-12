@@ -1,0 +1,6 @@
+state parliaments, same parliament and role, SPD minus CDU/CSU: +8.3 [+1.0, +15.6], n 10, p 0.030
+state parliaments, same parliament and role, GRUENE minus CDU/CSU: +4.4 [+0.5, +8.4], n 16, p 0.028
+state parliaments, same parliament and role, LINKE minus CDU/CSU: +7.5 [+0.8, +14.2], n 11, p 0.032
+state parliaments, CDU/CSU governing minus opposition, same parliament: +2.8 [-2.9, +8.5], n 7, p 0.280
+federal parliament, CDU/CSU in opposition: 12.3
+federal parliament, CDU/CSU governing: 21.1

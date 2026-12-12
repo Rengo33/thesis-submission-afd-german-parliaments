@@ -1,0 +1,8 @@
+1. Pairs of a speech and a named established party: share criticised, year after minus year before (pp)
+   share of coalition partners among the named parties: 9.3 -> 18.5 %
+   observed change                        -7.8 [-10.8, -4.9] (16 parliaments, 15 fall)
+   mix of relations held at its level     -5.5 [-8.2, -2.7] (16 parliaments, 14 fall)
+
+2. Short speeches: 2,912 of 25,104 speeches of 50 to 99 words scored, weight 8.62
+   100 words or more (main)                -7.4 [-9.4, -5.3] (16 parliaments, 16 fall)
+   with the speeches of 50 to 99 words     -6.8 [-8.6, -5.0] (16 parliaments, 16 fall)

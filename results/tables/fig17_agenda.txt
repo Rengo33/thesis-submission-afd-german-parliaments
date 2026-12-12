@@ -1,0 +1,27 @@
+By quarter (mean over parliaments, %):
+               Established parties   AfD
+event_quarter                           
+-8                             8.1   NaN
+-7                             5.5   NaN
+-6                             6.0   NaN
+-5                             7.6   NaN
+-4                             6.6   NaN
+-3                             5.9   NaN
+-2                             6.6   NaN
+-1                             6.4   NaN
+ 1                             7.1  10.2
+ 2                             6.0   8.3
+ 3                             7.6  11.4
+ 4                             7.3  10.3
+ 5                             6.6  10.3
+ 6                             5.0   8.1
+ 7                             5.5   7.7
+ 8                             3.7   5.3
+
+First year: AfD 9.6 %, established parties 6.4 %, AfD minus established +3.22 [+1.96, +4.48], 15 parliaments, higher for the AfD in 15, p 0.0001
+Established parties, year after minus year before: +0.61 [-2.41, +3.63], 16 parliaments
+  CDU/CSU    +0.93 [-2.69, +4.56], 16 parliaments
+  SPD        +0.98 [-2.20, +4.16], 16 parliaments
+  Greens     +0.97 [-2.62, +4.56], 14 parliaments
+  Die Linke  +1.55 [-2.13, +5.23], 10 parliaments
+  FDP        -0.70 [-7.02, +5.62], 6 parliaments

@@ -1,0 +1,8 @@
+# Analysis (code/ except corpus/ and scoring/). tested with Python 3.14.
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+matplotlib==3.11.2
+# Only for data/prepare/validation.py (reads the coders' workbooks)
+openpyxl==3.1.5
+# R (only code/appendix_did/fig41_honest.R): install.packages("HonestDiD")  # version 0.2.8

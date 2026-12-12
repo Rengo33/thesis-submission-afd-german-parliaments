@@ -1,0 +1,14 @@
+Step 1: 20 speeches, four authors (blind) and ChatGPT, Claude, Gemini
+kappa between two authors (mean, lowest and highest of six pairs); majority of the authors against majority of the LLMs
+
+                          cases  majority_cases  mean   low  high  majorities  same_answer
+measure                                                                                   
+criticism                    46              44  0.81  0.74  0.91        1.00           44
+hostile                      46              42  0.26 -0.06  0.62        0.66           38
+personal                     46              40  0.50  0.34  0.70        1.00           40
+direction                    46              39  0.65  0.55  0.75        0.92           37
+classifiable                 20              18  0.43  0.24  0.76        0.85           17
+immigration_classifiable     20              20  0.85  0.69  1.00        1.00           20
+topic                        20              20  0.81  0.67  0.94        0.94           19
+
+Main topic, Jev against each author, mean kappa: 0.82

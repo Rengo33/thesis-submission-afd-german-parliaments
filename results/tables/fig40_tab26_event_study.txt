@@ -1,0 +1,47 @@
+H1a event study by quarter, reference = quarter -1, comparison = parliaments not yet entered
+percentage points; delete-one-parliament jackknife SE; t with 13 df
+
+== controls: none
+   quarter        -12    -11    -10     -9     -8     -7     -6     -5     -4     -3     -2      1      2      3      4      5      6      7      8
+   estimate     -1.29  -0.96  -1.99  -1.77  -3.49  -0.99  -1.93  +0.42  +0.83  +0.21  -1.17  -7.09  -8.89  -8.82 -10.53  -9.81 -10.18 -11.90 -10.97
+   SE            2.02   2.21   2.06   1.80   1.40   2.16   1.88   1.80   1.64   1.55   1.66   2.52   2.54   2.98   4.46   3.67   5.74   8.08   6.18
+   parliaments     12     12     12     12     12     11     12     12     12     12     12     11     12     12     11     10      8      8      7
+   first year (1..4)                 -8.83  SE 2.19  p two-sided 0.001
+   second year (5..8)               -10.71  SE 4.41  p two-sided 0.030
+   quarters -4..-2                   -0.05  SE 1.19  p two-sided 0.970
+   year -2 (-8..-5)                  -1.50  SE 1.56  p two-sided 0.355
+   year -3 (-12..-9)                 -1.51  SE 1.72  p two-sided 0.397
+   all quarters before (-12..-2)     -1.10  SE 1.43  p two-sided 0.453
+
+== controls: economy   coefficients: unemployment +1.15, gdp_growth -0.04
+   quarter        -12    -11    -10     -9     -8     -7     -6     -5     -4     -3     -2      1      2      3      4      5      6      7      8
+   estimate     -1.52  -1.34  -2.17  -1.89  -3.59  -1.23  -2.02  +0.39  +0.75  -0.04  -1.27  -7.20  -8.74  -8.61 -10.16  -9.48  -9.72 -11.34 -10.36
+   SE            2.01   1.95   2.03   1.78   1.34   2.08   1.75   1.75   1.60   1.42   1.66   2.57   2.46   2.93   4.39   3.52   5.51   7.84   6.12
+   parliaments     12     12     12     12     12     11     12     12     12     12     12     11     12     12     11     10      8      8      7
+   first year (1..4)                 -8.68  SE 2.11  p two-sided 0.001
+   second year (5..8)               -10.23  SE 4.27  p two-sided 0.032
+   quarters -4..-2                   -0.19  SE 1.15  p two-sided 0.874
+   year -2 (-8..-5)                  -1.61  SE 1.48  p two-sided 0.297
+   year -3 (-12..-9)                 -1.73  SE 1.67  p two-sided 0.318
+   all quarters before (-12..-2)     -1.27  SE 1.37  p two-sided 0.372
+
+== controls: calendar   coefficients: c-4 -1.47, c-3 +3.46, c-2 +1.27, c-1 +2.54, start +3.03, after +0.39
+   quarter        -12    -11    -10     -9     -8     -7     -6     -5     -4     -3     -2      1      2      3      4      5      6      7      8
+   estimate     +0.86  +1.09  +0.04  +0.14  -1.71  +0.94  -0.14  +2.20  +3.80  -1.07  -0.76  -4.49  -6.38  -5.69  -7.32  -6.41  -7.05  -8.49  -6.76
+   SE            2.06   2.21   1.99   1.68   1.18   2.07   2.00   2.09   2.03   2.33   1.44   3.14   3.43   4.69   4.01   2.87   7.89   8.77   7.00
+   parliaments     12     12     12     12     12     11     12     12     12     12     12     11     12     12     11     10      8      8      7
+   first year (1..4)                 -5.97  SE 2.91  p two-sided 0.061
+   second year (5..8)                -7.18  SE 5.53  p two-sided 0.217
+   quarters -4..-2                   +0.66  SE 1.21  p two-sided 0.595
+   year -2 (-8..-5)                  +0.32  SE 1.61  p two-sided 0.846
+   year -3 (-12..-9)                 +0.53  SE 1.67  p two-sided 0.755
+   all quarters before (-12..-2)     +0.49  SE 1.38  p two-sided 0.729
+
+Table 27: mean difference (jackknife SE)
+                                                               none         economy        calendar
+   Quarters -4 to -2                                   -0.0 (1.2)    -0.2 (1.2)    +0.7 (1.2)
+   Second year before entry (quarters -8 to -5)        -1.5 (1.6)    -1.6 (1.5)    +0.3 (1.6)
+   Third year before entry (quarters -12 to -9)        -1.5 (1.7)    -1.7 (1.7)    +0.5 (1.7)
+   All eleven quarters before entry                    -1.1 (1.4)    -1.3 (1.4)    +0.5 (1.4)
+   Mean difference detectable with 80 percent power             4.3             4.1             4.2
+   First-year difference                               -8.8 (2.2)    -8.7 (2.1)    -6.0 (2.9)

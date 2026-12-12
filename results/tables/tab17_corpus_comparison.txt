@@ -1,0 +1,3 @@
+Sittings                 4,329   thesis: 4,329
+Speech words            201.0M   thesis: 201.0 million
+Interjections            92.6%   thesis: 92.6% linked

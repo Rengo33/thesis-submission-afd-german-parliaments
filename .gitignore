@@ -1,0 +1,19 @@
+_rescued/
+data/*
+!data/README.md
+!data/get_data.sh
+!data/SHA256SUMS
+__pycache__/
+*.pyc
+.DS_Store
+out/
+
+# Data deposit (filled by data/get_data.sh) and outputs
+data/state/
+data/federal/
+data/data/
+data/h1a/
+data/reactions/
+data/validation/
+!data/prepare_deposit.py
+!data/prepare/

@@ -1,0 +1,15 @@
+Three decision models, 775 pairs in 394 speeches; reference pairs (ChatGPT and Claude agree): criticism 739, hostile tone 713
+price: EUR per million input tokens (TypeSafe 2026; Google 2026; LLM Reference 2026); kappa at each model's best cutoff
+measure                       price  Criticism  Hostile tone
+TypeSafe (jev-1.14.0)         0.038      0.858         0.804
+Google (gemini-decision-1)    0.091      0.850         0.764
+Subquadratic (SubQ Snap 1.2)  0.036      0.846         0.721
+
+best cutoff
+measure       Criticism  Hostile tone
+model                                
+Jev                 0.5          0.40
+Google              0.5          0.35
+Subquadratic        0.1          0.03
+
+ChatGPT against Claude: criticism 0.895, hostile tone 0.837

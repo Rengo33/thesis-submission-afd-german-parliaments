@@ -1,0 +1,17 @@
+Hostile tone among mentions by established parties (at least 20 mentions per target and parliament-year)
+AfD 69.0%, BSW 29.9%, mean BSW minus AfD -39.1 pp
+BSW lower in 7 of 7 parliament-years across 3 states.
+      state  year  AfD  BSW  gap_pp
+Brandenburg  2025 58.9 28.9   -30.0
+Brandenburg  2026 60.8 48.4   -12.4
+    Sachsen  2024 73.9 28.6   -45.3
+    Sachsen  2025 73.9 37.5   -36.4
+    Sachsen  2026 66.5 41.7   -24.8
+  Thüringen  2025 71.8 12.0   -59.8
+  Thüringen  2026 76.9 12.2   -64.7
+Mean gap by state (pp)
+state
+Brandenburg   -21.2
+Sachsen       -35.5
+Thüringen     -62.2
+Equal weight per state: -39.6 pp. Descriptive comparison only.

@@ -1,0 +1,18 @@
+speeches of the window (found again in the extended corpus)                          31,463   thesis: 31,463
+Table 21: speeches of 50 to 99 words, robustness only                                 1,447   thesis: all 1,447
+roster: office periods                                                                  108   thesis: 108
+roster: persons                                                                         107   thesis: 107
+speeches without a role counted as government speeches (roster)                         353   thesis: 353
+  of them before 4 June 2014                                                            148   thesis: 148
+government speeches in the sample                                                     3,054   thesis: 3,054
+speeches shortened by the chair-text cut                                       3,232 (10.3%)   thesis: 3,232 (10.3%)
+  share of all words removed                                                           2.0%   thesis: 2.0%
+  median cut, words                                                                      36   thesis: 36
+  share cut, established parties before entry                                         11.9%   thesis: 11.9%
+  share cut, established parties 2018 and 2019                                         9.9%   thesis: 9.9%
+sample speeches with a request for an interposed question                               446   thesis: 446
+sample speeches that open as an interposed question                                      78   thesis: 78
+  share with a request, Q4 2013 to Q3 2016                                             1.1%   thesis: 0.9% to 1.2%
+  share with a request, campaign year                                                  0.9%   thesis: 0.9% to 1.2%
+  share with a request, 2018                                                           3.0%   thesis: 3.0%
+  share with a request, 2019                                                           1.2%   thesis: 0.9% to 1.2%

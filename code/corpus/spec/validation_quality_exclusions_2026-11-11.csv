@@ -1,0 +1,43 @@
+speech_id,reason
+RA0559CC60B8AA9D,Unresolved merge: starts with Melanie Leonhard SPD and later contains Andre Trepoll CDU contribution
+RAA46749236E73CE,Unresolved intervention ownership: Ronald Pohle CDU merged with Valentin Lippmann Greens and later contributions
+R806E2C03269245A,Unresolved question ownership: Daniel Roi AfD turn contains Guido Heuer CDU question
+RBA615ED565BFF75,Wrong party (12 Nov 2026): chair calls Meyer of the FREIE WÄHLER; mapped to Greens by surname
+R81BF8BD5761FD93,Misattributed (12 Nov 2026): labelled Marie Luise von Halem (Greens) but text is a CDU speaker (Kleine Anfrage with Barbara Richstein; 'Wir als CDU-Fraktion')
+R88C83D59A27171A,Unresolved merge (12 Nov 2026): Eva von Angern (Linke) intervention runs into a CDU speaker ('wie wir als CDU-Fraktion ... umgehen')
+R52FD6AD164DCB16,Unresolved merge (12 Nov 2026): Helmut Dammann-Tamke (CDU) speech contains a Green contribution ('Minister Meyer und uns Grünen')
+R6127F12315C4AD3,"Merged turn (12 Nov 2026, merge detector + reading): question and minister answer"
+R43FD4EF29F15AEF,"Merged turn (12 Nov 2026, merge detector + reading): chair voting procedure and petitions report"
+R53C0680416B0430,"Merged turn (12 Nov 2026, merge detector + reading): questioner and answer before own speech"
+R55219B8A403F9AE,"Merged turn (12 Nov 2026, merge detector + reading): previous speaker before chair call"
+R0A6BC421C9C69D9,"Merged turn (12 Nov 2026, merge detector + reading): chair admonition"
+RFEB01E83B795E1A,"Merged turn (12 Nov 2026, merge detector + reading): opposition speaker after own speech"
+R61435ADF36853C1,"Merged turn (12 Nov 2026, merge detector + reading): AfD speaker after own speech"
+R12341CA82AD07A6,"Merged turn (12 Nov 2026, merge detector + reading): minister answer and MP question"
+R8EE0FB97FA84385,"Merged turn (12 Nov 2026, merge detector + reading): previous speaker before chair call"
+R1EE9D592227D412,"Merged turn (12 Nov 2026, merge detector + reading): AfD speaker"
+R757FB2734D7F6C7,"Merged turn (12 Nov 2026, merge detector + reading): previous speaker at start"
+R5BEF2544858B32D,"Merged turn (12 Nov 2026, merge detector + reading): previous speaker at start"
+R6C0BDBC94DC2A0F,"Merged turn (12 Nov 2026, merge detector + reading): minister answer and MP question"
+R15AA60BF741AE54,"Merged turn (12 Nov 2026, merge detector + reading): AfD question after own speech"
+R828E7C68DF165BC,"Merged turn (12 Nov 2026, merge detector + reading): AfD reply after own speech"
+R24559DCEC8EAB9D,"Merged turn (12 Nov 2026, merge detector + reading): other party intervention"
+R0DFFD1E07DB8A83,"Merged turn (12 Nov 2026, merge detector + reading): other MP question"
+R5CDD80A94F10136,"Merged turn (12 Nov 2026, merge detector + reading): chair voting procedure"
+RB1E74BD7208C3D4,"Merged turn (12 Nov 2026, merge detector + reading): chair and Linke speaker after own speech"
+R214EDCD39592D45,"Merged turn (12 Nov 2026, merge detector + reading): question, minister answer and next item"
+R0A8B63762342F1A,"Merged turn (12 Nov 2026, merge detector + reading): previous speaker at start"
+RA10F8904D921230,"Merged turn (12 Nov 2026, merge detector + reading): previous speaker at start"
+R81F3DABB727AB20,"Merged turn (12 Nov 2026, merge detector + reading): other MP intervention"
+R0CCA9575778CB3E,"Merged turn (12 Nov 2026, merge detector + reading): other MP reply"
+R3E29EF753AFBF8B,"Merged turn (12 Nov 2026, merge detector + reading): previous speaker at start"
+R51D4554433C5D3E,"Probable merged turn, quarantined (12 Nov 2026): possible second speaker after closing"
+RB53524210E54F4B,"Probable merged turn, quarantined (12 Nov 2026): question by another speaker before own speech"
+RA6CF3F4AD791913,"Probable merged turn, quarantined (12 Nov 2026): question to minister, possible answer"
+R087B170DB1E985E,"Probable merged turn, quarantined (12 Nov 2026): probable second speaker after closing"
+R6F6BB407FB873AB,"Probable merged turn, quarantined (12 Nov 2026): possible opposition speaker after minister"
+RBA0192FF4020643,"Probable merged turn, quarantined (12 Nov 2026): possible second speaker after closing"
+R756968B769CD727,"Probable merged turn, quarantined (12 Nov 2026): probable second speaker (Enquete report) after closing"
+R887CADB40F46C03,"Merged turn (12 Nov 2026, merge detector + reading): agenda items of later sittings after own speech"
+R761B97425752DF8,"Merged turn (12 Nov 2026, merge detector + reading): Staatssekretär answer after own question"
+R29CBFA5BE4BE363,"Merged turn (12 Nov 2026, self-reference read): AfD speech (Klingen) runs into a CSU speaker (Werte Kollegen von der AfD ... Wir von der CSU)"

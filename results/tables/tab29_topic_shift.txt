@@ -1,0 +1,34 @@
+                          Topic  State change  State low  State high  Parliaments  Federal change  Federal low  Federal high  Parties
+                    Immigration          0.24       0.18        0.29           15            0.20         0.15          0.24        5
+             Economy and labour          0.12       0.04        0.19           16            0.13         0.10          0.16        5
+         Environment and energy          0.11       0.05        0.17           16            0.03        -0.01          0.07        5
+  Internal security and justice          0.06      -0.02        0.13           16            0.15         0.09          0.22        5
+  Housing and urban development          0.04      -0.12        0.21            9           -0.09        -0.15         -0.03        4
+Institutions and administration          0.04      -0.02        0.09           15            0.12         0.04          0.20        4
+       Universities and science         -0.00      -0.09        0.08           10           -0.04        -0.12          0.04        4
+   Federal and European affairs           NaN        NaN         NaN            1           -0.04        -0.10          0.03        5
+    Agriculture and rural areas         -0.03      -0.58        0.52            4            0.10         0.04          0.16        4
+             Budget and finance         -0.04      -0.10        0.02           16           -0.02        -0.06          0.02        5
+   Transport and infrastructure         -0.06      -0.14        0.03           12           -0.12        -0.20         -0.05        4
+       Social policy and health         -0.06      -0.13        0.02           16           -0.06        -0.10         -0.01        5
+    Culture, media and religion         -0.06      -0.11       -0.01           15           -0.07        -0.14          0.01        4
+                        Schools         -0.06      -0.13        0.00           16            0.07         0.02          0.12        2
+               Family and youth         -0.08      -0.12       -0.05           15           -0.09        -0.12         -0.05        5
+
+State parliaments, environment and energy, change by party (mean over parliaments):
+        mean  size
+party             
+CDU     0.15    10
+FDP     0.07     5
+GRUENE  0.09    14
+LINKE   0.04     9
+SPD     0.15    15
+
+Federal parliament, internal security and justice, change by party:
+        change  variance
+party                   
+CDU       0.18      0.00
+FDP       0.08      0.02
+GRUENE    0.18      0.00
+LINKE     0.03      0.00
+SPD       0.31      0.00

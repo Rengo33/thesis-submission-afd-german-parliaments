@@ -1,0 +1,27 @@
+Step 2: positions of Jev against the mean of ChatGPT and Claude, speeches placed by all three
+
+left-right: 179 speeches, correlation 0.914, mean absolute gap 0.178, Jev minus chat LLMs +0.064
+  error before entry +0.070, after +0.058, change -0.012 [-0.093, +0.064]
+  party means (five speeches or more)
+         n   jev  llms
+party                 
+LINKE   43  1.00  0.92
+GRUENE  53  1.09  0.98
+SPD     47  1.22  1.15
+CDU     36  2.21  2.24
+  change of the party mean after entry
+         jev  llms  n_before  n_after
+party                                
+CDU    -0.40 -0.40        15       21
+GRUENE  0.01 -0.01        31       22
+LINKE   0.05 -0.01        20       23
+SPD    -0.16 -0.09        23       24
+
+immigration: 36 speeches, correlation 0.926, mean absolute gap 0.286, Jev minus chat LLMs +0.146
+  error before entry +0.115, after +0.179, change +0.064 [-0.166, +0.304]
+  party means (five speeches or more)
+         n   jev  llms
+party                 
+GRUENE  11  1.15  0.86
+LINKE    9  1.20  0.89
+CDU     12  2.49  2.54

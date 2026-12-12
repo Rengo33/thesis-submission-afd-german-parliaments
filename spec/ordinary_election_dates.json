@@ -1,0 +1,14 @@
+{
+  "checked": "2026-10-29",
+  "scope": "Official sources replacing eight previously missing first-sitting dates; other corpus-derived dates still require verification.",
+  "dates": [
+    {"state":"Baden-Württemberg","election":"2011-03-27","first_sitting":"2011-05-11","url":"https://www.landtag-bw.de/de/mediathek/videos/1-sitzung-vom-11-mai-2011-478794"},
+    {"state":"Bayern","election":"2008-09-28","first_sitting":"2008-10-20","url":"https://www.bayern.landtag.de/fileadmin/Sach_Sprechregister/WP16/sachregister_wp16.pdf"},
+    {"state":"Bayern","election":"2013-09-15","first_sitting":"2013-10-07","url":"https://www.bayern.landtag.de/aktuelles/aus-dem-plenum/konstituierende-sitzung-des-17-bayerischen-landtags-am-7-oktober-2013-um-15-uhr/"},
+    {"state":"Hamburg","election":"2008-02-24","first_sitting":"2008-03-12","url":"https://www.buergerschaft-hh.de/parldok/dokument/22886/19_001_plenarprotokoll_19_1"},
+    {"state":"Hamburg","election":"2011-02-20","first_sitting":"2011-03-07","url":"https://www.hamburg.de/contentblob/3376572/b6c493de959690dc3ebb8f29c6e0cca8/data/handbuch2012-2013.pdf"},
+    {"state":"Rheinland-Pfalz","election":"2011-03-27","first_sitting":"2011-05-18","url":"https://dokumente.landtag.rlp.de/landtag/plenarprotokolle/PLPR-Sitzung-16-001.pdf"},
+    {"state":"Schleswig-Holstein","election":"2009-09-27","first_sitting":"2009-10-27","url":"https://www.landtag.ltsh.de/infothek/wahl17/drucks/2500.html"},
+    {"state":"Schleswig-Holstein","election":"2012-05-06","first_sitting":"2012-06-05","url":"https://www.landtag.ltsh.de/presseticker/2012-06-05-11-02-25-6b4c/"}
+  ]
+}

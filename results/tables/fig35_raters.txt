@@ -1,0 +1,21 @@
+Criticism of a party: mean kappa with the four authors, percent of the 46 pairs coded yes
+                name  kappa  percent_yes   kind
+              Gemini   0.89           48    llm
+             ChatGPT   0.89           48    llm
+              Claude   0.89           48    llm
+             Coder 2   0.85           46 author
+             Coder 4   0.83           50 author
+             Coder 1   0.80           43 author
+             Coder 3   0.77           52 author
+Jev (decision model)   0.76           46    jev
+
+Hostile tone: mean kappa with the four authors, percent of the 46 pairs coded yes
+                name  kappa  percent_yes   kind
+              Gemini   0.52           28    llm
+              Claude   0.51           24    llm
+             ChatGPT   0.51           30    llm
+Jev (decision model)   0.46           33    jev
+             Coder 3   0.41           22 author
+             Coder 4   0.33           33 author
+             Coder 1   0.26            9 author
+             Coder 2   0.03            4 author

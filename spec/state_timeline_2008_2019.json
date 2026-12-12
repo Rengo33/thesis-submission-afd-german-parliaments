@@ -1,0 +1,344 @@
+{
+  "version": "2026-10-27",
+  "scope": "Landtag elections, legislative-term starts and state governments, 16 German states, 2008-2019. Built for the election/term/government diagnostics in REVIEW_2026-10-27_Design-Decisions-and-Measurement.md section 1.",
+  "sources": {
+    "elections": {
+      "url": "https://www.bundeswahlleiterin.de/dam/jcr/a333e523-0717-42ad-a772-d5ad7e7e97cc/ltw_erg_gesamt.pdf",
+      "pages": "108-114 (seat tables)",
+      "pdf_sha256": "dbaf0e891e21592b999bd0626be051df8db4d4ec70dd20c105d9b8c1c77ee02d",
+      "note": "Same file and hash as party_representation_register.json. Election dates and AfD seats read from the seat rows."
+    },
+    "first_sittings_entry_terms": "afd_first_entry_register.json (sourced individually).",
+    "first_sittings_other_terms": "First speech date of the legislative period in SpeakGer (Lange & Jentsch 2023). For all 9 entry terms where both exist, this equals the sourced first sitting exactly; it also matches independent dates for Sachsen 2009/2019 and Hessen 2008/2014. Sachsen-Anhalt is rejected: its SpeakGer period 6 starts 2011-02-11, before the 2011-03-20 election, so period labels there are wrong. Treat these dates as corpus-derived, not officially sourced.",
+    "governments": "German Wikipedia cabinet lists, secondary source: 'Liste der Ministerpräsidenten der deutschen Länder' (revid 270400566) and the per-state Landesregierung/Senat pages and cabinet articles; revision ids recorded per state. Verify against official cabinet records before citing in the thesis."
+  },
+  "fields": {
+    "elections[].early": "true when the election was brought forward (dissolution, lost majority, court ruling) rather than held at the end of a full term.",
+    "elections[].afd_seats": "AfD seats won; 0 also covers elections before the AfD existed (founded 6 Feb 2013) or where it did not stand.",
+    "terms[].first_sitting_basis": "register = afd_first_entry_register.json; corpus = SpeakGer first speech date; null = not yet available (state file not downloaded, or corpus period label rejected).",
+    "governments[].from": "Day the cabinet took office (or head of government elected) where the source gives a day; 'precision' says otherwise.",
+    "governments[].parties": "Governing parties, normalised as in party_representation_register.json (GRUENE, LINKE, FW = Freie Wähler, SSW kept)."
+  },
+  "states": [
+    {
+      "state": "Baden-Württemberg",
+      "elections": [
+        {"date": "2011-03-27", "early": false, "afd_seats": 0},
+        {"date": "2016-03-13", "early": false, "afd_seats": 23, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2011-03-27", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2016-03-13", "first_sitting": "2016-05-11", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2006-06-14", "head": "Oettinger", "parties": ["CDU", "FDP"], "precision": "added 2026-11-21: CDU-FDP since 2006, day not verified; closes the gap before 2010-02-10"},
+        {"from": "2010-02-10", "head": "Mappus", "parties": ["CDU", "FDP"]},
+        {"from": "2011-05-12", "head": "Kretschmann", "parties": ["GRUENE", "SPD"]},
+        {"from": "2016-05-12", "head": "Kretschmann", "parties": ["GRUENE", "CDU"]}
+      ],
+      "wiki_revids": {"Landesregierung von Baden-Württemberg": 269337799, "Kabinett Kretschmann II": 269666247}
+    },
+    {
+      "state": "Bayern",
+      "elections": [
+        {"date": "2008-09-28", "early": false, "afd_seats": 0},
+        {"date": "2013-09-15", "early": false, "afd_seats": 0, "note": "AfD did not stand."},
+        {"date": "2018-10-14", "early": false, "afd_seats": 22, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2008-09-28", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2013-09-15", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2018-10-14", "first_sitting": "2018-11-05", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2008-10-27", "head": "Seehofer", "parties": ["CSU", "FDP"]},
+        {"from": "2013-10-08", "head": "Seehofer", "parties": ["CSU"]},
+        {"from": "2018-03-16", "head": "Söder", "parties": ["CSU"]},
+        {"from": "2018-11-06", "head": "Söder", "parties": ["CSU", "FW"]}
+      ],
+      "wiki_revids": {"Bayerische Staatsregierung": 270931401}
+    },
+    {
+      "state": "Berlin",
+      "elections": [
+        {"date": "2011-09-18", "early": false, "afd_seats": 0},
+        {"date": "2016-09-18", "early": false, "afd_seats": 25, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2011-09-18", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2016-09-18", "first_sitting": "2016-10-27", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2006-11-23", "head": "Wowereit", "parties": ["SPD", "LINKE"], "precision": "carried over from 2006; start not re-verified"},
+        {"from": "2011-11-24", "head": "Wowereit", "parties": ["SPD", "CDU"]},
+        {"from": "2014-12-11", "head": "Müller", "parties": ["SPD", "CDU"]},
+        {"from": "2016-12-08", "head": "Müller", "parties": ["SPD", "LINKE", "GRUENE"]}
+      ],
+      "wiki_revids": {"Senat Wowereit IV": 260916678, "Senat Müller I": 260916680, "Senat Müller II": 269591163}
+    },
+    {
+      "state": "Brandenburg",
+      "elections": [
+        {"date": "2009-09-27", "early": false, "afd_seats": 0},
+        {"date": "2014-09-14", "early": false, "afd_seats": 11, "afd_first_entry": true},
+        {"date": "2019-09-01", "early": false, "afd_seats": 23}
+      ],
+      "terms": [
+        {"election": "2009-09-27", "first_sitting": "2009-10-21", "first_sitting_basis": "corpus"},
+        {"election": "2014-09-14", "first_sitting": "2014-10-08", "first_sitting_basis": "register"},
+        {"election": "2019-09-01", "first_sitting": "2019-09-25", "first_sitting_basis": "corpus"}
+      ],
+      "governments": [
+        {"from": "2004-09-19", "head": "Platzeck", "parties": ["SPD", "CDU"]},
+        {"from": "2009-11-06", "head": "Platzeck", "parties": ["SPD", "LINKE"]},
+        {"from": "2013-08-28", "head": "Woidke", "parties": ["SPD", "LINKE"]},
+        {"from": "2014-11-05", "head": "Woidke", "parties": ["SPD", "LINKE"]},
+        {"from": "2019-11-20", "head": "Woidke", "parties": ["SPD", "CDU", "GRUENE"]}
+      ],
+      "wiki_revids": {"Landesregierung Brandenburg": 265381094}
+    },
+    {
+      "state": "Bremen",
+      "elections": [
+        {"date": "2011-05-22", "early": false, "afd_seats": 0},
+        {"date": "2015-05-10", "early": false, "afd_seats": 4, "afd_first_entry": true},
+        {"date": "2019-05-26", "early": false, "afd_seats": 5}
+      ],
+      "terms": [
+        {"election": "2011-05-22", "first_sitting": "2011-06-29", "first_sitting_basis": "corpus"},
+        {"election": "2015-05-10", "first_sitting": "2015-07-01", "first_sitting_basis": "register"},
+        {"election": "2019-05-26", "first_sitting": "2019-07-03", "first_sitting_basis": "corpus"}
+      ],
+      "governments": [
+        {"from": "2007-07-01", "head": "Böhrnsen", "parties": ["SPD", "GRUENE"], "precision": "year"},
+        {"from": "2011-07-01", "head": "Böhrnsen", "parties": ["SPD", "GRUENE"], "precision": "year"},
+        {"from": "2015-07-15", "head": "Sieling", "parties": ["SPD", "GRUENE"]},
+        {"from": "2019-08-15", "head": "Bovenschulte", "parties": ["SPD", "GRUENE", "LINKE"]}
+      ],
+      "wiki_revids": {"Senat der Freien Hansestadt Bremen": 267830296}
+    },
+    {
+      "state": "Hamburg",
+      "elections": [
+        {"date": "2008-02-24", "early": false, "afd_seats": 0},
+        {"date": "2011-02-20", "early": true, "afd_seats": 0, "note": "CDU-GAL coalition ended 29 Nov 2010; CDU minority senate until the election."},
+        {"date": "2015-02-15", "early": false, "afd_seats": 8, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2008-02-24", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2011-02-20", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2015-02-15", "first_sitting": "2015-03-02", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2008-05-07", "head": "von Beust", "parties": ["CDU", "GRUENE"], "precision": "year; 2008-2010 per source"},
+        {"from": "2010-08-25", "head": "Ahlhaus", "parties": ["CDU", "GRUENE"]},
+        {"from": "2010-11-29", "head": "Ahlhaus", "parties": ["CDU"], "minority": true},
+        {"from": "2011-03-07", "head": "Scholz", "parties": ["SPD"]},
+        {"from": "2015-04-15", "head": "Scholz", "parties": ["SPD", "GRUENE"]},
+        {"from": "2018-03-28", "head": "Tschentscher", "parties": ["SPD", "GRUENE"]}
+      ],
+      "wiki_revids": {"Senat der Freien und Hansestadt Hamburg": 264871889, "Senat Ahlhaus": 265861972, "Senat Scholz II": 268365922}
+    },
+    {
+      "state": "Hessen",
+      "elections": [
+        {"date": "2008-01-27", "early": false, "afd_seats": 0},
+        {"date": "2009-01-18", "early": true, "afd_seats": 0, "note": "No government formed after 2008; Koch caretaker 5 Apr 2008 - 5 Feb 2009."},
+        {"date": "2013-09-22", "early": false, "afd_seats": 0, "note": "AfD stood and failed the threshold."},
+        {"date": "2018-10-28", "early": false, "afd_seats": 19, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2008-01-27", "first_sitting": "2008-04-05", "first_sitting_basis": "corpus"},
+        {"election": "2009-01-18", "first_sitting": "2009-02-05", "first_sitting_basis": "corpus"},
+        {"election": "2013-09-22", "first_sitting": "2014-01-18", "first_sitting_basis": "corpus"},
+        {"election": "2018-10-28", "first_sitting": "2019-01-18", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2008-04-05", "head": "Koch", "parties": ["CDU"], "caretaker": true},
+        {"from": "2009-02-05", "head": "Koch", "parties": ["CDU", "FDP"]},
+        {"from": "2010-08-31", "head": "Bouffier", "parties": ["CDU", "FDP"]},
+        {"from": "2014-01-18", "head": "Bouffier", "parties": ["CDU", "GRUENE"]},
+        {"from": "2019-01-18", "head": "Bouffier", "parties": ["CDU", "GRUENE"]}
+      ],
+      "wiki_revids": {"Kabinett Koch III": 268932052, "Kabinett Bouffier II": 260913148, "Liste der Ministerpräsidenten Hessens ab 1945": 248630778}
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "elections": [
+        {"date": "2011-09-04", "early": false, "afd_seats": 0},
+        {"date": "2016-09-04", "early": false, "afd_seats": 18, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2011-09-04", "first_sitting": "2011-10-04", "first_sitting_basis": "corpus"},
+        {"election": "2016-09-04", "first_sitting": "2016-10-04", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2008-10-06", "head": "Sellering", "parties": ["SPD", "CDU"]},
+        {"from": "2011-10-25", "head": "Sellering", "parties": ["SPD", "CDU"]},
+        {"from": "2016-11-01", "head": "Sellering", "parties": ["SPD", "CDU"]},
+        {"from": "2017-07-04", "head": "Schwesig", "parties": ["SPD", "CDU"]}
+      ],
+      "wiki_revids": {"Landesregierung von Mecklenburg-Vorpommern": 261880629}
+    },
+    {
+      "state": "Niedersachsen",
+      "elections": [
+        {"date": "2008-01-27", "early": false, "afd_seats": 0},
+        {"date": "2013-01-20", "early": false, "afd_seats": 0, "note": "Before the AfD was founded."},
+        {"date": "2017-10-15", "early": true, "afd_seats": 9, "afd_first_entry": true, "note": "SPD-Green majority lost when a Green MP left the group in early August 2017; early election agreed 7 Aug 2017."}
+      ],
+      "terms": [
+        {"election": "2008-01-27", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2013-01-20", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2017-10-15", "first_sitting": "2017-11-14", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2008-02-26", "head": "Wulff", "parties": ["CDU", "FDP"]},
+        {"from": "2010-07-01", "head": "McAllister", "parties": ["CDU", "FDP"]},
+        {"from": "2013-02-19", "head": "Weil", "parties": ["SPD", "GRUENE"]},
+        {"from": "2017-08-04", "head": "Weil", "parties": ["SPD", "GRUENE"], "minority": true, "precision": "early August 2017 per source"},
+        {"from": "2017-11-22", "head": "Weil", "parties": ["SPD", "CDU"]}
+      ],
+      "wiki_revids": {"Niedersächsische Landesregierung": 262785141, "Kabinett Weil I": 268960093}
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "elections": [
+        {"date": "2010-05-09", "early": false, "afd_seats": 0},
+        {"date": "2012-05-13", "early": true, "afd_seats": 0, "note": "Minority government lost the budget vote."},
+        {"date": "2017-05-14", "early": false, "afd_seats": 16, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2010-05-09", "first_sitting": "2010-06-09", "first_sitting_basis": "corpus"},
+        {"election": "2012-05-13", "first_sitting": "2012-05-31", "first_sitting_basis": "corpus"},
+        {"election": "2017-05-14", "first_sitting": "2017-06-01", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2005-06-24", "head": "Rüttgers", "parties": ["CDU", "FDP"]},
+        {"from": "2010-07-15", "head": "Kraft", "parties": ["SPD", "GRUENE"], "minority": true},
+        {"from": "2012-06-21", "head": "Kraft", "parties": ["SPD", "GRUENE"]},
+        {"from": "2017-06-30", "head": "Laschet", "parties": ["CDU", "FDP"]}
+      ],
+      "wiki_revids": {"Landesregierung von Nordrhein-Westfalen": 262475557, "Kabinett Kraft I": 268767595}
+    },
+    {
+      "state": "Rheinland-Pfalz",
+      "elections": [
+        {"date": "2011-03-27", "early": false, "afd_seats": 0},
+        {"date": "2016-03-13", "early": false, "afd_seats": 14, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2011-03-27", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2016-03-13", "first_sitting": "2016-05-18", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2006-05-18", "head": "Beck", "parties": ["SPD"], "precision": "year"},
+        {"from": "2011-05-18", "head": "Beck", "parties": ["SPD", "GRUENE"], "precision": "year"},
+        {"from": "2013-01-16", "head": "Dreyer", "parties": ["SPD", "GRUENE"]},
+        {"from": "2016-05-18", "head": "Dreyer", "parties": ["SPD", "FDP", "GRUENE"]}
+      ],
+      "wiki_revids": {"Landesregierung von Rheinland-Pfalz": 271009757, "Kabinett Dreyer II": 269169749}
+    },
+    {
+      "state": "Saarland",
+      "elections": [
+        {"date": "2009-08-30", "early": false, "afd_seats": 0},
+        {"date": "2012-03-25", "early": true, "afd_seats": 0, "note": "CDU ended the Jamaica coalition in January 2012."},
+        {"date": "2017-03-26", "early": false, "afd_seats": 3, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2009-08-30", "first_sitting": "2009-09-23", "first_sitting_basis": "corpus"},
+        {"election": "2012-03-25", "first_sitting": "2012-04-24", "first_sitting_basis": "corpus"},
+        {"election": "2017-03-26", "first_sitting": "2017-04-25", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2004-09-05", "head": "Müller", "parties": ["CDU"], "precision": "added 2026-11-21: CDU alone 2004-2009, election day used as start; closes the gap before 2009-11-10"},
+        {"from": "2009-11-10", "head": "Müller", "parties": ["CDU", "FDP", "GRUENE"], "precision": "year"},
+        {"from": "2011-08-10", "head": "Kramp-Karrenbauer", "parties": ["CDU", "FDP", "GRUENE"]},
+        {"from": "2012-01-12", "head": "Kramp-Karrenbauer", "parties": ["CDU"], "minority": true},
+        {"from": "2012-05-09", "head": "Kramp-Karrenbauer", "parties": ["CDU", "SPD"]},
+        {"from": "2017-05-17", "head": "Kramp-Karrenbauer", "parties": ["CDU", "SPD"]},
+        {"from": "2018-03-01", "head": "Hans", "parties": ["CDU", "SPD"]}
+      ],
+      "wiki_revids": {"Landesregierung des Saarlandes": 270963653, "Kabinett Kramp-Karrenbauer I": 268932059, "Kabinett Kramp-Karrenbauer II": 260912535, "Kabinett Kramp-Karrenbauer III": 269899597}
+    },
+    {
+      "state": "Sachsen",
+      "elections": [
+        {"date": "2009-08-30", "early": false, "afd_seats": 0},
+        {"date": "2014-08-31", "early": false, "afd_seats": 14, "afd_first_entry": true},
+        {"date": "2019-09-01", "early": false, "afd_seats": 38}
+      ],
+      "terms": [
+        {"election": "2009-08-30", "first_sitting": "2009-09-29", "first_sitting_basis": "corpus"},
+        {"election": "2014-08-31", "first_sitting": "2014-09-29", "first_sitting_basis": "register"},
+        {"election": "2019-09-01", "first_sitting": "2019-10-01", "first_sitting_basis": "corpus"}
+      ],
+      "governments": [
+        {"from": "2008-05-28", "head": "Tillich", "parties": ["CDU", "SPD"]},
+        {"from": "2009-09-29", "head": "Tillich", "parties": ["CDU", "FDP"]},
+        {"from": "2014-11-13", "head": "Tillich", "parties": ["CDU", "SPD"]},
+        {"from": "2017-12-13", "head": "Kretschmer", "parties": ["CDU", "SPD"]},
+        {"from": "2019-12-20", "head": "Kretschmer", "parties": ["CDU", "GRUENE", "SPD"]}
+      ],
+      "wiki_revids": {"Sächsische Staatsregierung": 271122692, "Kabinett Tillich III": 268757839}
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "elections": [
+        {"date": "2011-03-20", "early": false, "afd_seats": 0},
+        {"date": "2016-03-13", "early": false, "afd_seats": 25, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2011-03-20", "first_sitting": null, "first_sitting_basis": null, "note": "SpeakGer period label rejected (period 6 starts before this election)."},
+        {"election": "2016-03-13", "first_sitting": "2016-04-12", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2006-04-24", "head": "Böhmer", "parties": ["CDU", "SPD"], "precision": "year"},
+        {"from": "2011-04-19", "head": "Haseloff", "parties": ["CDU", "SPD"]},
+        {"from": "2016-04-25", "head": "Haseloff", "parties": ["CDU", "SPD", "GRUENE"], "precision": "month (April 2016); day not confirmed in source"}
+      ],
+      "wiki_revids": {"Landesregierung von Sachsen-Anhalt": 271127732}
+    },
+    {
+      "state": "Schleswig-Holstein",
+      "elections": [
+        {"date": "2009-09-27", "early": true, "afd_seats": 0, "note": "CDU-SPD coalition ended 21 Jul 2009."},
+        {"date": "2012-05-06", "early": true, "afd_seats": 0, "note": "Brought forward after the state constitutional court ruled the electoral law unconstitutional (2010). Basis: general knowledge, not re-sourced here."},
+        {"date": "2017-05-07", "early": false, "afd_seats": 5, "afd_first_entry": true}
+      ],
+      "terms": [
+        {"election": "2009-09-27", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2012-05-06", "first_sitting": null, "first_sitting_basis": null},
+        {"election": "2017-05-07", "first_sitting": "2017-06-06", "first_sitting_basis": "register"}
+      ],
+      "governments": [
+        {"from": "2005-04-27", "head": "Carstensen", "parties": ["CDU", "SPD"]},
+        {"from": "2009-07-21", "head": "Carstensen", "parties": ["CDU"], "caretaker": true, "precision": "SPD left 21 Jul 2009"},
+        {"from": "2009-10-27", "head": "Carstensen", "parties": ["CDU", "FDP"], "precision": "year"},
+        {"from": "2012-06-12", "head": "Albig", "parties": ["SPD", "GRUENE", "SSW"]},
+        {"from": "2017-06-28", "head": "Günther", "parties": ["CDU", "GRUENE", "FDP"]}
+      ],
+      "wiki_revids": {"Landesregierung von Schleswig-Holstein": 246268558, "Kabinett Albig": 260911336}
+    },
+    {
+      "state": "Thüringen",
+      "elections": [
+        {"date": "2009-08-30", "early": false, "afd_seats": 0},
+        {"date": "2014-09-14", "early": false, "afd_seats": 11, "afd_first_entry": true},
+        {"date": "2019-10-27", "early": false, "afd_seats": 22}
+      ],
+      "terms": [
+        {"election": "2009-08-30", "first_sitting": "2009-09-29", "first_sitting_basis": "corpus"},
+        {"election": "2014-09-14", "first_sitting": "2014-10-14", "first_sitting_basis": "register"},
+        {"election": "2019-10-27", "first_sitting": "2019-11-26", "first_sitting_basis": "corpus"}
+      ],
+      "governments": [
+        {"from": "2003-06-05", "head": "Althaus", "parties": ["CDU"]},
+        {"from": "2009-10-30", "head": "Lieberknecht", "parties": ["CDU", "SPD"]},
+        {"from": "2014-12-05", "head": "Ramelow", "parties": ["LINKE", "SPD", "GRUENE"]}
+      ],
+      "wiki_revids": {"Thüringer Landesregierung": 270418632, "Kabinett Ramelow I": 267852837}
+    }
+  ]
+}

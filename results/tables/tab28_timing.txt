@@ -1,0 +1,13 @@
+Entry quarter and state characteristics, 2010 to 2013: Spearman's rho, sixteen states
+                             rho       p
+Level of criticism         +0.43    0.09
+Trend in criticism         -0.24    0.38
+Eastern state              -0.59    0.02
+Unemployment rate          -0.45    0.08
+GDP growth                 -0.08    0.78
+
+First year against the year before entry, no control (pp)
+   all parliaments                 -8.1  (14 parliaments)
+   eastern                         -7.9  (5 parliaments)
+   western, Berlin included        -8.2  (9 parliaments)
+   without the entries of 2017     -7.8  (10 parliaments)

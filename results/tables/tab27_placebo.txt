@@ -1,0 +1,20 @@
+First year after elections with and without AfD entry (pp, jackknife SE), no control
+N counts distinct elections contributing at least one contrast to the estimate.
+
+Table 13 election pool (16 candidates without AfD entry)
+Comparison parliaments                   AfD entry  No AfD entry    Difference       p  N entry / other
+Reference: last quarter before the first sitting
+   Not yet entered                     -8.8 (2.2)   -1.0 (2.1)   -7.9 (2.8)   0.014  12 / 15
+   Not yet entered, no own election    -9.6 (3.6)   -1.5 (2.4)   -8.0 (3.4)   0.035  11 / 15
+Reference: year before the first sitting
+   Not yet entered                     -8.1 (1.4)   -0.5 (1.2)   -7.6 (2.2)   0.004  14 / 16
+   Not yet entered, no own election    -8.1 (1.4)   -1.7 (1.8)   -6.4 (2.4)   0.021  13 / 16
+
+Sensitivity: all available earlier elections (19 candidates without AfD entry)
+Comparison parliaments                   AfD entry  No AfD entry    Difference       p  N entry / other
+Reference: last quarter before the first sitting
+   Not yet entered                     -8.8 (2.2)   -1.9 (1.8)   -6.9 (2.7)   0.022  12 / 18
+   Not yet entered, no own election    -9.6 (3.6)   -2.6 (2.0)   -6.9 (3.4)   0.063  11 / 18
+Reference: year before the first sitting
+   Not yet entered                     -8.1 (1.4)   -0.5 (1.2)   -7.6 (2.2)   0.004  14 / 16
+   Not yet entered, no own election    -8.1 (1.4)   -1.7 (1.8)   -6.4 (2.4)   0.021  13 / 16

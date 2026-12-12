@@ -1,0 +1,8 @@
+Step 3: the six forms of criticism, pairs with the form (authors, Jev) and agreement, 145 pairs
+                    authors  jev  precision  recall    f1  kappa
+Policy                   81   94       0.82    0.95  0.88   0.70
+Performance              56   84       0.58    0.88  0.70   0.44
+Lying or bad faith       48   52       0.75    0.81  0.78   0.66
+Insult                    3   30       0.10    1.00  0.18   0.15
+Ridicule                 46   72       0.51    0.80  0.63   0.39
+Personal abuse            5   17       0.24    0.80  0.36   0.33

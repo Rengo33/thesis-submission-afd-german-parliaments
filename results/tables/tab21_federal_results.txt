@@ -1,0 +1,38 @@
+speeches: 28,331, before 17,345, 2018 5,063, speakers 872
+                                                            criticise | name (main)        | name another established party | criticise (all speeches)
+A. Speeches naming another established party that criticise one
+  members of parliament and government members, all quarters before 79.0  75.2  -3.8 [-6.4, -1.4] |  46.4  47.8  +1.5 [-1.0, +4.2] |  36.6  36.0  -0.7 [-3.3, +1.9]
+  against the quarters before the campaign year              78.4  75.2  -3.2 [-5.9, -0.7] |  47.0  47.8  +0.9 [-1.8, +3.6] |  36.8  36.0  -0.9 [-3.4, +1.7]
+  against the campaign year                                  80.8  75.2  -5.6 [-8.4, -2.9] |  44.6  47.8  +3.2 [+0.2, +6.2] |  36.1  36.0  -0.1 [-2.9, +2.7]
+  2018 and 2019 together                                     79.0  75.6  -3.4 [-5.7, -1.2] |  46.4  46.5  +0.1 [-2.2, +2.7] |  36.6  35.2  -1.5 [-3.8, +0.8]
+  CDU/CSU                                                    80.9  73.7  -7.2 [-11.1, -3.3] |  40.4  41.3  +0.9 [-3.5, +5.4] |  32.7  30.4  -2.3 [-6.4, +1.9]
+  SPD                                                        66.4  62.3  -4.1 [-10.9, +2.0] |  48.3  46.0  -2.3 [-7.4, +3.5] |  32.1  28.6  -3.4 [-8.5, +1.7]
+  Greens                                                     90.1  83.0  -7.1 [-11.5, -2.8] |  50.3  53.9  +3.6 [-1.2, +8.1] |  45.4  44.8  -0.6 [-5.6, +4.3]
+  Die Linke                                                  85.0  83.2  -1.8 [-7.0, +3.2] |  52.1  55.3  +3.1 [-1.5, +8.1] |  44.3  46.0  +1.7 [-3.1, +6.9]
+B. Who changes
+  members of parliament                                      80.3  77.8  -2.5 [-4.6, -0.4] |  49.3  51.4  +2.1 [+0.1, +4.3] |  39.6  40.0  +0.4 [-1.7, +2.6]
+  government members                                         51.4  23.5 -27.9 [-41.0, -12.5] |  20.0  19.9  -0.2 [-6.3, +6.2] |  10.3   4.7  -5.6 [-9.3, -2.4]
+  share of government speeches: before 10.1%, 2018 11.4%
+C. Robustness
+  four parties only, without the FDP                         79.1  68.6 -10.5 [-13.9, -7.3] |  46.2  39.6  -6.6 [-9.1, -4.1] |  36.5  27.2  -9.3 [-11.7, -6.8]
+  one year on each side, members of parliament               81.9  77.8  -4.1 [-6.6, -1.5] |  47.6  51.4  +3.8 [+1.3, +6.3] |  39.0  40.0  +1.0 [-1.4, +3.4]
+  without Q1 2018 (caretaker government)                     79.0  75.7  -3.3 [-5.9, -0.7] |  46.4  46.6  +0.3 [-2.6, +3.1] |  36.6  35.3  -1.3 [-4.2, +1.2]
+  only members of parliament who speak in both terms (363)   81.6  76.4  -5.3 [-7.9, -2.6] |  50.4  50.4  -0.1 [-2.5, +2.4] |  41.2  38.5  -2.7 [-5.1, -0.3]
+  with the speeches of 50-99 words                           78.8  74.8  -4.0 [-6.5, -1.5] |  44.8  46.0  +1.2 [-1.5, +4.1] |  35.3  34.4  -0.9 [-3.4, +1.7]
+  without speeches flagged for interposed questions          78.9  75.1  -3.8 [-6.4, -1.2] |  46.1  47.2  +1.1 [-1.6, +3.8] |  36.4  35.5  -0.9 [-3.5, +1.6]
+  without speeches shortened by the chair-text cut           79.2  75.2  -3.9 [-6.8, -1.4] |  46.0  47.4  +1.4 [-1.3, +4.2] |  36.4  35.7  -0.8 [-3.4, +2.0]
+D. Which parties are criticised (share of all speeches)
+  only established parties                                   36.3  30.0
+  only the AfD                                                0.2   9.7
+  the AfD and an established party                            0.4   6.0
+  any party                                                  36.9  45.6
+E. Treatment when named, 2018: AfD / FDP / Greens and Die Linke; AfD minus FDP [95% CI]
+  criticised                                                 85.4 /  67.7 /  63.3   +17.7 [+13.1, +22.3]
+  hostile tone                                               70.9 /  38.1 /  31.6   +32.8 [+27.7, +37.9]
+  personal criticism                                         67.5 /  34.4 /  29.8   +33.1 [+27.8, +38.2]
+  share of speeches naming the party                         18.3 /  17.5
+F. Positions of CDU/CSU, SPD, Greens and Die Linke (0-4 scale), Q4 2016 to Q3 2017 against 2018
+  left-right mean position                                   1.38  1.32 -0.06 [-0.09, -0.02]   n 2143/2169
+  left-right distance between the parties                    0.59  0.57 -0.02 [-0.07, +0.03]   n 2143/2169
+  immigration mean position                                   1.53  1.51 -0.02 [-0.08, +0.05]   n 291/423
+  immigration distance between the parties                    0.64  0.62 -0.03 [-0.11, +0.05]   n 291/423

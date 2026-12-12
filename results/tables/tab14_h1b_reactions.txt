@@ -1,0 +1,5 @@
+Reaction      From                   AfD  Other opp.  Difference [95% CI]        n       p
+Applause      Governing parties      0.6         6.2   -5.6 [ -7.4,  -3.8]         15  0.0000
+Applause      Opposition parties     0.7        16.1  -15.3 [-20.8,  -9.9]          9  0.0002
+Interjections Governing parties     17.3        12.3   +5.0 [ -0.4, +10.4]         15  0.0674
+Interjections Opposition parties     8.8         3.8   +5.1 [ +1.9,  +8.2]          9  0.0058

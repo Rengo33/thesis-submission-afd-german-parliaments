@@ -1,0 +1,24 @@
+{
+  "version": "2026-10-25",
+  "scope": "First AfD electoral entry; exposure remains absorbing after first entry. German states, not countries.",
+  "election_source": "https://www.bundeswahlleiterin.de/dam/jcr/a333e523-0717-42ad-a772-d5ad7e7e97cc/ltw_erg_gesamt.pdf",
+  "date_definition": "first_sitting is the constituting plenary sitting, NOT necessarily the legal start of the term (notably Bremen).",
+  "states": [
+    {"state":"Sachsen","election":"2014-08-31","first_sitting":"2014-09-29","sitting_source":"https://www.landtag.sachsen.de/data/xml/sitzungskalender/Plenum_6-1.pdf"},
+    {"state":"Brandenburg","election":"2014-09-14","first_sitting":"2014-10-08","sitting_source":"https://www.landtag.brandenburg.de/de/meldungen/der_1._%28konstituierenden%29_sitzung_des_landtages_brandenburg/8617"},
+    {"state":"Thüringen","election":"2014-09-14","first_sitting":"2014-10-14","sitting_source":"https://parldok.thueringer-landtag.de/ParlDok/dokument/53581/1-plenarsitzung.pdf","source_note":"Original transcript, sixth legislative term, first constituting sitting."},
+    {"state":"Hamburg","election":"2015-02-15","first_sitting":"2015-03-02","sitting_source":"https://www.luewu.de/wp-content/uploads/2025/07/AANZ_HH_2017-44.pdf","source_note":"Official gazette, printed page 850, published by the Hamburg justice authority."},
+    {"state":"Bremen","election":"2015-05-10","first_sitting":"2015-07-01","sitting_source":"https://www.gruene-fraktion-bremen.de/fileadmin/bremen/homepage/0-BBue/Protokolle/L-Plenarprotokoll-19-01.pdf","source_note":"Original parliamentary transcript mirrored by parliamentary group; legal term start differs from first sitting."},
+    {"state":"Baden-Württemberg","election":"2016-03-13","first_sitting":"2016-05-11","sitting_source":"https://www.landtag-bw.de/resource/blob/232640/0462eb5c868cdca3106313068a20e67a/16_0001_11052016.pdf"},
+    {"state":"Rheinland-Pfalz","election":"2016-03-13","first_sitting":"2016-05-18","sitting_source":"https://www.rlp.de/service/pressemitteilungen/detail/erste-plenarsitzung"},
+    {"state":"Sachsen-Anhalt","election":"2016-03-13","first_sitting":"2016-04-12","sitting_source":"https://www.landtag.sachsen-anhalt.de/2016/amtliches-endergebnis-der-wahl-steht-nun-fest/konstituierende-sitzung-findet-am-12-april-statt"},
+    {"state":"Mecklenburg-Vorpommern","election":"2016-09-04","first_sitting":"2016-10-04","sitting_source":"https://www.landtag-mv.de/aktuelles/artikel/konstituierende-sitzung-des-landtages-mecklenburg-vorpommern-am-4-oktober-2016"},
+    {"state":"Berlin","election":"2016-09-18","first_sitting":"2016-10-27","sitting_source":"https://www.parlament-berlin.de/ados/18/IIIPlen/protokoll/plen18-001-pp.pdf"},
+    {"state":"Saarland","election":"2017-03-26","first_sitting":"2017-04-25","sitting_source":"https://web.archive.org/web/20170426060443if_/https://www.landtag-saar.de/Dokumente/Tagesordnung/TO-16_01-nrw.pdf","source_note":"Archived original parliamentary voting record; date, first sitting, and AfD participation verified."},
+    {"state":"Schleswig-Holstein","election":"2017-05-07","first_sitting":"2017-06-06","sitting_source":"https://www.landtag.ltsh.de/nachrichten/17_06_vereidigung/"},
+    {"state":"Nordrhein-Westfalen","election":"2017-05-14","first_sitting":"2017-06-01","sitting_source":"https://www.landtag.nrw.de/files/live/sites/landtag-r20/files/Internet/II.A.3/II.1/Publikationen/files/Wahlr%C3%BCckblick%2018-WP%20scr.pdf"},
+    {"state":"Niedersachsen","election":"2017-10-15","first_sitting":"2017-11-14","sitting_source":"https://www.landtag-niedersachsen.de/parlamentsdokumente/steno/18_wp/endber001.pdf"},
+    {"state":"Bayern","election":"2018-10-14","first_sitting":"2018-11-05","sitting_source":"https://www.bayern.landtag.de/aktuelles/presse/pressemitteilungen/pressemitteilungen-2018/ilse-aigner-zur-landtagspraesidentin-gewaehlt-konstituierende-sitzung-des-18-bayerischen-landtags/"},
+    {"state":"Hessen","election":"2018-10-28","first_sitting":"2019-01-18","sitting_source":"https://starweb.hessen.de/cache/PLPR/20/1/00001.pdf"}
+  ]
+}

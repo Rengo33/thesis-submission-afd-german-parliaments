@@ -1,0 +1,17 @@
+                   State  Entry  Seats       Other parties       Government  Speeches
+                  Saxony 2014Q3    132 FDP, Die Linke, NPD         CDU--FDP       374
+             Brandenburg 2014Q4     88      FDP, Die Linke   SPD--Die Linke       364
+               Thuringia 2014Q4     88      FDP, Die Linke         CDU--SPD       413
+                 Hamburg 2015Q1    121      FDP, Die Linke              SPD       324
+                  Bremen 2015Q3     83      Die Linke, BIW      SPD--Greens       266
+           Saxony-Anhalt 2016Q2    105           Die Linke         CDU--SPD       320
+       Baden-Württemberg 2016Q2    138                 FDP      Greens--SPD       310
+    Rhineland-Palatinate 2016Q2    101                  --      SPD--Greens       308
+Mecklenburg-W. Pomerania 2016Q4     71      Die Linke, NPD         SPD--CDU       346
+                  Berlin 2016Q4    149  Die Linke, Pirates         SPD--CDU       290
+                Saarland 2017Q2     51  Die Linke, Pirates         CDU--SPD       125
+  North Rhine-Westphalia 2017Q2    237        FDP, Pirates      SPD--Greens       489
+      Schleswig-Holstein 2017Q2     69   FDP, Pirates, SSW SPD--Greens--SSW       324
+            Lower Saxony 2017Q4    137                 FDP      SPD--Greens       430
+                 Bavaria 2018Q4    180        Freie Wähler              CSU       288
+                   Hesse 2019Q1    110      FDP, Die Linke      CDU--Greens       317

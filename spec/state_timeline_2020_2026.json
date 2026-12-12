@@ -1,0 +1,944 @@
+{
+ "version": "2026-12-01",
+ "scope": "Landtag elections, legislative-term starts and state governments, 16 German states, 2020 to November 2026. Extension of state_timeline_2008_2019.json in the same format; the government in office on 1 April 2020 is repeated as the first entry of each state.",
+ "sources": "Every election and government entry was checked on 2 Dec 2026 against German Wikipedia: the seat box of the election page (AfD seats) and the infobox of the cabinet or senate page (head, start date, coalition). The 2026 entries were also checked by web search on 1 Dec 2026 (state government and Landtag press pages, bpb, ZDF, wahlrecht.de). Five start dates were corrected by one to six days. 'from' is the cabinet start as Wikipedia gives it. first_sitting is read from the protocol of sitting 1 (Hamburg term 22 from the Bürgerschaft's ParlDok list).",
+ "fields": {
+  "elections": "date, term the election opens, afd_seats (seats won; null = not found), early",
+  "terms": "election, term, first_sitting",
+  "governments": "from (head elected or cabinet sworn in), head, parties (first = party of the head)"
+ },
+ "states": [
+  {
+   "state": "Baden-Württemberg",
+   "elections": [
+    {
+     "date": "2021-03-14",
+     "term": 17,
+     "afd_seats": 17,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Baden-Württemberg 2021 (seat box; election date in the text)"
+    },
+    {
+     "date": "2026-03-08",
+     "term": 18,
+     "afd_seats": 35,
+     "early": false,
+     "verified": true,
+     "note": "preliminary official result: Greens 56, CDU 56, AfD 35, SPD 10 of 157 seats",
+     "source": "de.wikipedia.org, Landtagswahl in Baden-Württemberg 2026 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2021-03-14",
+     "term": 17,
+     "first_sitting": "2021-05-11",
+     "first_sitting_basis": "protocol of sitting 1"
+    },
+    {
+     "election": "2026-03-08",
+     "term": 18,
+     "first_sitting": "2026-05-12",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2016-05-12",
+     "head": "Kretschmann",
+     "parties": [
+      "GRUENE",
+      "CDU"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Kretschmann II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2021-05-12",
+     "head": "Kretschmann",
+     "parties": [
+      "GRUENE",
+      "CDU"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Kretschmann III (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2026-05-13",
+     "head": "Özdemir",
+     "parties": [
+      "GRUENE",
+      "CDU"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Özdemir (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Bayern",
+   "elections": [
+    {
+     "date": "2023-10-08",
+     "term": 19,
+     "afd_seats": 32,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Bayern 2023 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2023-10-08",
+     "term": 19,
+     "first_sitting": "2023-10-30",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2018-11-06",
+     "head": "Söder",
+     "parties": [
+      "CSU",
+      "FW"
+     ],
+     "verified": true,
+     "note": "Start date corrected from 2018-11-12 to the cabinet start on Wikipedia.",
+     "source": "de.wikipedia.org, Kabinett Söder II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2023-10-31",
+     "head": "Söder",
+     "parties": [
+      "CSU",
+      "FW"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Söder III (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Berlin",
+   "elections": [
+    {
+     "date": "2021-09-26",
+     "term": 19,
+     "afd_seats": 13,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Wahl zum Abgeordnetenhaus von Berlin 2021 (seat box; election date in the text)"
+    },
+    {
+     "date": "2023-02-12",
+     "term": 19,
+     "afd_seats": 17,
+     "early": true,
+     "verified": true,
+     "note": "repeat election ordered by the constitutional court; same term 19",
+     "source": "de.wikipedia.org, Wahl zum Abgeordnetenhaus von Berlin 2023 (seat box; election date in the text)"
+    },
+    {
+     "date": "2026-09-20",
+     "term": 20,
+     "afd_seats": 29,
+     "early": false,
+     "verified": true,
+     "note": "Die Linke strongest party; final result 153 seats, AfD 29 (Wikipedia seat box).",
+     "source": "de.wikipedia.org, Wahl zum Abgeordnetenhaus von Berlin 2026 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2021-09-26",
+     "term": 19,
+     "first_sitting": "2021-11-04",
+     "first_sitting_basis": "protocol of sitting 1"
+    },
+    {
+     "election": "2026-09-20",
+     "term": 20,
+     "first_sitting": "2026-10-29",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2016-12-08",
+     "head": "Müller",
+     "parties": [
+      "SPD",
+      "LINKE",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Müller II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2021-12-21",
+     "head": "Giffey",
+     "parties": [
+      "SPD",
+      "GRUENE",
+      "LINKE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Giffey (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2023-04-27",
+     "head": "Wegner",
+     "parties": [
+      "CDU",
+      "SPD"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Wegner (infobox: head, start, coalition)"
+    }
+   ],
+   "note": "After the election of 20 Sep 2026 Linke, Greens and SPD negotiate a coalition (talks started 2 Nov 2026); the Wegner senate stays in office until a new one is elected."
+  },
+  {
+   "state": "Brandenburg",
+   "elections": [
+    {
+     "date": "2024-09-22",
+     "term": 8,
+     "afd_seats": 30,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Brandenburg 2024 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2024-09-22",
+     "term": 8,
+     "first_sitting": "2024-10-17",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2019-11-20",
+     "head": "Woidke",
+     "parties": [
+      "SPD",
+      "CDU",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Woidke III (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2024-12-11",
+     "head": "Woidke",
+     "parties": [
+      "SPD",
+      "BSW"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Woidke IV (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2026-01-06",
+     "head": "Woidke",
+     "parties": [
+      "SPD"
+     ],
+     "verified": true,
+     "note": "SPD ends the coalition with BSW; minority government, the three former BSW ministers stay in office without party",
+     "source": "de.wikipedia.org, Kabinett Woidke IV (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2026-03-18",
+     "head": "Woidke",
+     "parties": [
+      "SPD",
+      "CDU"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Woidke V (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Bremen",
+   "elections": [
+    {
+     "date": "2023-05-14",
+     "term": 21,
+     "afd_seats": 0,
+     "early": false,
+     "verified": true,
+     "note": "AfD not admitted to the election",
+     "source": "de.wikipedia.org, Bürgerschaftswahl in Bremen 2023 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2023-05-14",
+     "term": 21,
+     "first_sitting": "2023-06-29",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2019-08-15",
+     "head": "Bovenschulte",
+     "parties": [
+      "SPD",
+      "GRUENE",
+      "LINKE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Bovenschulte I (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2023-07-05",
+     "head": "Bovenschulte",
+     "parties": [
+      "SPD",
+      "GRUENE",
+      "LINKE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Bovenschulte II (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Hamburg",
+   "elections": [
+    {
+     "date": "2020-02-23",
+     "term": 22,
+     "afd_seats": 7,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Bürgerschaftswahl in Hamburg 2020 (seat box; election date in the text)"
+    },
+    {
+     "date": "2025-03-02",
+     "term": 23,
+     "afd_seats": 10,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Bürgerschaftswahl in Hamburg 2025 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2020-02-23",
+     "term": 22,
+     "first_sitting": "2020-03-18",
+     "first_sitting_basis": "ParlDok list of the Bürgerschaft (Plenarprotokoll 22/1, 18.03.2020)"
+    },
+    {
+     "election": "2025-03-02",
+     "term": 23,
+     "first_sitting": "2025-03-26",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2018-03-28",
+     "head": "Tschentscher",
+     "parties": [
+      "SPD",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Tschentscher I (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2020-06-10",
+     "head": "Tschentscher",
+     "parties": [
+      "SPD",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Tschentscher II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2025-05-07",
+     "head": "Tschentscher",
+     "parties": [
+      "SPD",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Senat Tschentscher III (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Hessen",
+   "elections": [
+    {
+     "date": "2023-10-08",
+     "term": 21,
+     "afd_seats": 28,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Hessen 2023 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2023-10-08",
+     "term": 21,
+     "first_sitting": "2024-01-18",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2019-01-18",
+     "head": "Bouffier",
+     "parties": [
+      "CDU",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Bouffier III (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2022-05-31",
+     "head": "Rhein",
+     "parties": [
+      "CDU",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Rhein I (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2024-01-18",
+     "head": "Rhein",
+     "parties": [
+      "CDU",
+      "SPD"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Rhein II (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Mecklenburg-Vorpommern",
+   "elections": [
+    {
+     "date": "2021-09-26",
+     "term": 8,
+     "afd_seats": 14,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Mecklenburg-Vorpommern 2021 (seat box; election date in the text)"
+    },
+    {
+     "date": "2026-09-20",
+     "term": 9,
+     "afd_seats": 32,
+     "early": false,
+     "verified": true,
+     "note": "preliminary result: AfD 32, SPD 29, Linke 5, Greens 5 of 71 seats; CDU (4.9 percent) and BSW (4.8) not in the Landtag",
+     "source": "de.wikipedia.org, Landtagswahl in Mecklenburg-Vorpommern 2026 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2021-09-26",
+     "term": 8,
+     "first_sitting": "2021-10-26",
+     "first_sitting_basis": "protocol of sitting 1"
+    },
+    {
+     "election": "2026-09-20",
+     "term": 9,
+     "first_sitting": "2026-10-20",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2017-07-04",
+     "head": "Schwesig",
+     "parties": [
+      "SPD",
+      "CDU"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Schwesig I (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2021-11-15",
+     "head": "Schwesig",
+     "parties": [
+      "SPD",
+      "LINKE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Schwesig II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2026-11-16",
+     "head": "Schwesig",
+     "parties": [
+      "SPD",
+      "LINKE",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Schwesig III (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Niedersachsen",
+   "elections": [
+    {
+     "date": "2022-10-09",
+     "term": 19,
+     "afd_seats": 18,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Niedersachsen 2022 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2022-10-09",
+     "term": 19,
+     "first_sitting": "2022-11-08",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2017-11-22",
+     "head": "Weil",
+     "parties": [
+      "SPD",
+      "CDU"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Weil II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2022-11-08",
+     "head": "Weil",
+     "parties": [
+      "SPD",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Weil III (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2025-05-20",
+     "head": "Lies",
+     "parties": [
+      "SPD",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Lies (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Nordrhein-Westfalen",
+   "elections": [
+    {
+     "date": "2022-05-15",
+     "term": 18,
+     "afd_seats": 12,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Nordrhein-Westfalen 2022 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2022-05-15",
+     "term": 18,
+     "first_sitting": "2022-06-01",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2017-06-30",
+     "head": "Laschet",
+     "parties": [
+      "CDU",
+      "FDP"
+     ],
+     "verified": true,
+     "note": "Start date corrected from 2017-06-27 to the cabinet start on Wikipedia.",
+     "source": "de.wikipedia.org, Kabinett Laschet (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2021-10-28",
+     "head": "Wüst",
+     "parties": [
+      "CDU",
+      "FDP"
+     ],
+     "verified": true,
+     "note": "Start date corrected from 2021-10-27 to the cabinet start on Wikipedia.",
+     "source": "de.wikipedia.org, Kabinett Wüst I (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2022-06-29",
+     "head": "Wüst",
+     "parties": [
+      "CDU",
+      "GRUENE"
+     ],
+     "verified": true,
+     "note": "Start date corrected from 2022-06-28 to the cabinet start on Wikipedia.",
+     "source": "de.wikipedia.org, Kabinett Wüst II (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Rheinland-Pfalz",
+   "elections": [
+    {
+     "date": "2021-03-14",
+     "term": 18,
+     "afd_seats": 9,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Rheinland-Pfalz 2021 (seat box; election date in the text)"
+    },
+    {
+     "date": "2026-03-22",
+     "term": 19,
+     "afd_seats": 24,
+     "early": false,
+     "verified": true,
+     "note": "AfD seats from a preliminary count; CDU, SPD, AfD and Greens in the Landtag; FDP, Linke and Freie Wähler below five percent",
+     "source": "de.wikipedia.org, Landtagswahl in Rheinland-Pfalz 2026 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2021-03-14",
+     "term": 18,
+     "first_sitting": "2021-05-18",
+     "first_sitting_basis": "protocol of sitting 1"
+    },
+    {
+     "election": "2026-03-22",
+     "term": 19,
+     "first_sitting": "2026-05-18",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2016-05-18",
+     "head": "Dreyer",
+     "parties": [
+      "SPD",
+      "FDP",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Dreyer II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2021-05-18",
+     "head": "Dreyer",
+     "parties": [
+      "SPD",
+      "GRUENE",
+      "FDP"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Dreyer III (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2024-07-10",
+     "head": "Schweitzer",
+     "parties": [
+      "SPD",
+      "GRUENE",
+      "FDP"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Schweitzer (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2026-05-18",
+     "head": "Schnieder",
+     "parties": [
+      "CDU",
+      "SPD"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Schnieder (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Saarland",
+   "elections": [
+    {
+     "date": "2022-03-27",
+     "term": 17,
+     "afd_seats": 3,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl im Saarland 2022 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2022-03-27",
+     "term": 17,
+     "first_sitting": "2022-04-25",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2018-03-01",
+     "head": "Hans",
+     "parties": [
+      "CDU",
+      "SPD"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Hans (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2022-04-25",
+     "head": "Rehlinger",
+     "parties": [
+      "SPD"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Rehlinger (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Sachsen",
+   "elections": [
+    {
+     "date": "2024-09-01",
+     "term": 8,
+     "afd_seats": 40,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Sachsen 2024 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2024-09-01",
+     "term": 8,
+     "first_sitting": "2024-10-01",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2019-12-20",
+     "head": "Kretschmer",
+     "parties": [
+      "CDU",
+      "GRUENE",
+      "SPD"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Kretschmer II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2024-12-19",
+     "head": "Kretschmer",
+     "parties": [
+      "CDU",
+      "SPD"
+     ],
+     "verified": true,
+     "note": "minority government Start date corrected from 2024-12-18 to the cabinet start on Wikipedia.",
+     "source": "de.wikipedia.org, Kabinett Kretschmer III (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Sachsen-Anhalt",
+   "elections": [
+    {
+     "date": "2021-06-06",
+     "term": 8,
+     "afd_seats": 23,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Sachsen-Anhalt 2021 (seat box; election date in the text)"
+    },
+    {
+     "date": "2026-09-06",
+     "term": 9,
+     "afd_seats": 39,
+     "early": false,
+     "verified": true,
+     "note": "AfD 39 of 83 seats (43.8 percent); CDU 15, SPD 8, Linke 8, Greens 8, BSW 5.",
+     "source": "de.wikipedia.org, Landtagswahl in Sachsen-Anhalt 2026 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2021-06-06",
+     "term": 8,
+     "first_sitting": "2021-07-06",
+     "first_sitting_basis": "protocol of sitting 1"
+    },
+    {
+     "election": "2026-09-06",
+     "term": 9,
+     "first_sitting": "2026-10-06",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2016-04-25",
+     "head": "Haseloff",
+     "parties": [
+      "CDU",
+      "SPD",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Haseloff II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2021-09-16",
+     "head": "Haseloff",
+     "parties": [
+      "CDU",
+      "SPD",
+      "FDP"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Haseloff III (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2026-01-28",
+     "head": "Schulze",
+     "parties": [
+      "CDU",
+      "SPD",
+      "FDP"
+     ],
+     "verified": true,
+     "note": "elected in January 2026 after Haseloff resigned (day from the model's knowledge); in office as caretaker after the election of 6 Sep 2026, no new government by late Nov 2026",
+     "source": "de.wikipedia.org, Kabinett Schulze (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Schleswig-Holstein",
+   "elections": [
+    {
+     "date": "2022-05-08",
+     "term": 20,
+     "afd_seats": 0,
+     "early": false,
+     "verified": true,
+     "note": "AfD below five percent: leaves the Landtag",
+     "source": "de.wikipedia.org, Landtagswahl in Schleswig-Holstein 2022 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2022-05-08",
+     "term": 20,
+     "first_sitting": "2022-06-07",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2017-06-28",
+     "head": "Günther",
+     "parties": [
+      "CDU",
+      "GRUENE",
+      "FDP"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Günther I (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2022-06-29",
+     "head": "Günther",
+     "parties": [
+      "CDU",
+      "GRUENE"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Günther II (infobox: head, start, coalition)"
+    }
+   ]
+  },
+  {
+   "state": "Thüringen",
+   "elections": [
+    {
+     "date": "2024-09-01",
+     "term": 8,
+     "afd_seats": 32,
+     "early": false,
+     "verified": true,
+     "source": "de.wikipedia.org, Landtagswahl in Thüringen 2024 (seat box; election date in the text)"
+    }
+   ],
+   "terms": [
+    {
+     "election": "2024-09-01",
+     "term": 8,
+     "first_sitting": "2024-09-26",
+     "first_sitting_basis": "protocol of sitting 1"
+    }
+   ],
+   "governments": [
+    {
+     "from": "2020-03-04",
+     "head": "Ramelow",
+     "parties": [
+      "LINKE",
+      "SPD",
+      "GRUENE"
+     ],
+     "verified": true,
+     "note": "minority government",
+     "source": "de.wikipedia.org, Kabinett Ramelow II (infobox: head, start, coalition)"
+    },
+    {
+     "from": "2024-12-12",
+     "head": "Voigt",
+     "parties": [
+      "CDU",
+      "BSW",
+      "SPD"
+     ],
+     "verified": true,
+     "source": "de.wikipedia.org, Kabinett Voigt (infobox: head, start, coalition)",
+     "note": "Minority government. The BSW ministers and MPs form the group Thüringen.Gerecht from September 2026 (Wikipedia: 'CDU, SPD und Thüringen.Gerecht (zuvor BSW)'; Wikidata lists their membership from 2026-09-06)."
+    }
+   ]
+  }
+ ]
+}
